@@ -76,3 +76,9 @@ Market kept improving all day: VIX fell from 23.15 (9:40am) to 21.97 (3pm), the 
 2. **Push notification on autonomous fills and newly-surfaced approval candidates** — a "notice" the instant a trade executes autonomously (first use: today's VSAT buy, above), or an "ask" the first time a no-catalyst/small-cap-tech candidate is newly surfaced (e.g. CBIO). Both triggers now carry this rule (opening-bell + market-hours).
 
 **Account status end of 3pm cycle:** 1 open stock position (VSAT, 4 sh, stop resting). Cash remaining ~$2,750. Micro-cap/sector caps: not applicable (VSAT is a real-catalyst mid-cap, no sector concentration). No options position.
+
+## Post-3pm: VSAT stopped out, revisit pre-market tomorrow
+
+**3:26pm ET:** VSAT's resting stop triggered — sold 4 sh @ $73.785 (stop $73.80/limit $73.50), a small controlled loss of -$3.74 (-1.3%). By ~3:50pm the stock had already bounced back to ~$74.20, above the stop level — this reads as a brief intraday pullback/whipsaw, not a trend reversal. Account back to flat, cash ~$3,045.73.
+
+**User's explicit instruction (2026-11-30 evening):** revisit VSAT early tomorrow morning (8am overnight true-up / 9:40am opening-bell cycle) — the Barclays double-upgrade catalyst (Equalweight→Overweight, PT $49→$100) may still be gaining traction and hadn't fully played out before today's tight stop caught a normal wiggle. **Action for tomorrow's early cycles:** pull a fresh VSAT quote + pre-market/5-min structure as part of Step 0 watchlist re-check; if it's basing cleanly (not chasing an already-extended gap) and the catalyst still checks out, treat as a fresh candidate on its own merits rather than a same-day re-chase (consistent with the STOCK TRAILING-STOP RULE: a clean stop-out doesn't get chased, but a fresh session's setup is evaluated independently).
