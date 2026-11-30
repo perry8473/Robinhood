@@ -41,3 +41,22 @@ Thin slate: CHA and NAT (both small/foreign, both beat) reported this morning; R
 **Standing reminders:**
 - Scheduled triggers are back to normal cadence starting today (9:40am/11am/12pm/3pm, pre-close options check, overnight checks, 6pm build, 8am true-up).
 - Worth a periodic sanity check that other standing triggers haven't been silently disabled, given this one was.
+
+## 9:40am opening-bell cycle — update
+
+**Step 0/1:** Flat confirmed again at the open (no WBD, no other holdings). Cash $3,049.47.
+
+**Step 3 — live market read:** SPX 7339.67, NDX 26970.53 — both green vs Friday's close (SPX +0.6%, NDX +0.9%). VIX 23.15, slightly improved from this morning's 23.71. Clean, non-chaotic open; no broad-market reason to stand down.
+
+**Step 4 — full 16-scan sweep:** Ran all 16 scans (4 cap-tier + 11 sector + options-flow) plus a 4-coin crypto check. Thin board overall — most hits are sub-$2B names with extreme relative volume, several triple-digit RVOL readings typical of thin/illiquid tape.
+
+**Step 5/6 — catalyst verification on anything with a real market cap and clean move:**
+- **SMMT (Summit Therapeutics, $8.5B cap)** — confirmed, dual-sourced catalyst: ivonescimab (lung cancer) beat Keytruda on PFS in the Phase III HARMONi-3 trial, Nasdaq halted the stock pre-market for the news, management call followed at 8am. Real, major, verified catalyst. **But structure is still chaotic** — 1-min bars since the open show a $16.30-$18.30 range (12%+) in the first 15 minutes, a sharp halt-reopen whipsaw, not a clean base. This cycle requires any new entry to be held unattended until 11am with no check-in; SMMT's post-halt volatility is too wide to set a stop that's both tight enough to matter and wide enough to survive normal noise for 80 unattended minutes. **Too early to call — re-check at 11am** for a cleaner base before considering entry, per Don't-Chase judgment.
+- **LIND (Lindblad Expeditions, $2.1B cap)** — confirmed catalyst: $41/share all-cash buyout by Advance (~$3.2B deal, board-approved, expected close Spring 2027). Real catalyst, but this is merger-arb, not a momentum setup — stock trades at $40.35, already ~1.6% off the $41 deal price with a 5-month timeline to close. No day-trade/swing edge here. Excluded as a fit, not for lack of catalyst.
+- **CBIO (Crescent Biopharma, $508M cap)** — explicitly **no company news** behind the +34-50% premarket pop per GuruFocus; only unconfirmed background (recent analyst rating changes, Dec investor-conference mentions). Fails catalyst confirmation — excluded, not actioned.
+- **SLGL, LAES (SEALSQ), SEER, APUS, TARA, VESI, HCAI, LICN, BGLC, BFLR, SGC, EWTX, FBIO** — all sub-$1B (several sub-$10M) with no catalyst check finding anything dated/company-specific; several show relative volume in the hundreds-to-thousands-x range, consistent with thin/illiquid speculative moves rather than tradeable setups. Not actioned.
+- **Crypto (BTC/ETH/SOL/DOGE):** all modestly red vs this morning's open (BTC -1.5%, ETH -1.9%, SOL -1.2%, DOGE flat) — no signal.
+
+**COHR/AAOI/LITE/FN/CIEN group:** not re-swept this cycle (no new scan hit refreshed it); still the standing watch-only note from this morning's true-up above — extended, no position, watching for a genuine pullback rather than chasing.
+
+**Outcome: no new stock or options entry this cycle.** Account remains flat. SMMT carried forward as the one live watch item for the 11am cycle (re-check structure once further off the halt-reopen chop).
