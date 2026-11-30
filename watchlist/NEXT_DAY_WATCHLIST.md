@@ -60,3 +60,19 @@ Thin slate: CHA and NAT (both small/foreign, both beat) reported this morning; R
 **COHR/AAOI/LITE/FN/CIEN group:** not re-swept this cycle (no new scan hit refreshed it); still the standing watch-only note from this morning's true-up above — extended, no position, watching for a genuine pullback rather than chasing.
 
 **Outcome: no new stock or options entry this cycle.** Account remains flat. SMMT carried forward as the one live watch item for the 11am cycle (re-check structure once further off the halt-reopen chop).
+
+## 11am / 12pm / 3pm cycles — summary
+
+Market kept improving all day: VIX fell from 23.15 (9:40am) to 21.97 (3pm), the best print of the entire multi-week de-risking episode. SPX/NDX both stayed green throughout (SPX +0.5-0.9%, NDX +0.8-1.6% vs Friday's close). A broad tech/cybersecurity rally broadened as the day went on (GOOG/GOOGL, PANW, CRWD, NET, SNOW, OKTA, ZS, STX, MSFT all up together by 3pm) — mostly broad-basket/sector-sympathy, not fresh single-stock catalysts.
+
+**SMMT** — carried the whole day. Clean staircase 9:45-10:55am (high $20.60 ~noon), then stalled/faded through the afternoon (flat-top pattern, now ~$19.94). Scored 80→75 across cycles, never cleared 85 — extension risk (+87% on the day) kept it capped. Not traded. Options checked and FAILED (wide spread, thin OI, IV already ~111-120% post-gap).
+
+**CBIO** — surfaced as a no-catalyst candidate for approval at 11am/12pm (continuing climb, no confirmed catalyst found after repeated WebSearch checks), carried forward through 3pm (~+40% on the day by 3pm). Never approved, never auto-executed per the no-catalyst gate.
+
+**VSAT (ViaSat, $9.7B cap) — TRADED at the 3pm cycle.** Confirmed real catalyst: Barclays double-upgrade (Equalweight→Overweight, PT raised $49→$100, dated today) citing DAT-unit value and lower capex. Structure was the cleanest of the entire session — a genuinely orderly, low-volatility grind higher all day (no whipsaws), from ~$68.24 open to ~$74.90 by 3pm (+16%). Scored **85** (real/dated institutional catalyst + exceptionally clean structure, docked for being a late-day entry after a 6+ hour run). Bought **4 shares @ $74.72 ($298.88)**, stop-limit sell resting at **stop $73.80 / limit $73.50, GTC**. Options checked and FAILED (the $75C 12/18 premium at $645/contract exceeds the $305 sizing cap). Push notification sent per the new standing rule.
+
+**Standing rules updated today (2026-11-30, both by explicit user instruction):**
+1. **9:50am/10:00am follow-up checks** on any "too early to call" name from the 9:40am cycle — don't wait for 11am to confirm a base. (Origin: SMMT's clean base formed 9:45-10:55am but wasn't actionable-confirmed until 11am, by which point the user was tied up and the move had largely played out by the time a reply was possible.)
+2. **Push notification on autonomous fills and newly-surfaced approval candidates** — a "notice" the instant a trade executes autonomously (first use: today's VSAT buy, above), or an "ask" the first time a no-catalyst/small-cap-tech candidate is newly surfaced (e.g. CBIO). Both triggers now carry this rule (opening-bell + market-hours).
+
+**Account status end of 3pm cycle:** 1 open stock position (VSAT, 4 sh, stop resting). Cash remaining ~$2,750. Micro-cap/sector caps: not applicable (VSAT is a real-catalyst mid-cap, no sector concentration). No options position.
