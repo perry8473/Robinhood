@@ -67,3 +67,11 @@ No FOMC meeting, major CPI/PPI/jobs release, or legislative deadline identified 
 6. Standard 9:40am full sweep will cover the rest of the board fresh.
 
 **Options note:** VSAT's $75C 12/18 (18 DTE) still shows yesterday's stale close, mark $5.95/contract ($595) — still FAILS the $305 sizing cap; re-check live once the options market opens. No other candidate today has a listed options chain worth checking (PXS has none; RBRK/NNE/CANG/CBIO are not long/scoreable candidates).
+
+## 9:40am-10:30am morning session outcome, and new standing preferences (explicit user instruction, 2026-12-01)
+
+VSAT, AAOI, and COHR all opened weak/choppy at 9:40am (VSAT briefly traded below Monday's close, AAOI round-tripped its whole pre-market gap) but cleanly reversed by 9:50am. VSAT was re-entered per its confirmed catalyst (4 sh @ $75.35, stop $72.50 — early-stage entry, wider stop per STOP WIDTH BY ENTRY CONTEXT). AAOI and COHR had no name-specific catalyst and were surfaced for approval; user approved both (COHR 1 sh @ $257.00, AAOI 5 sh @ $44.6973 avg), with user-specified -3% stops (COHR $249.30, AAOI $43.36). AAOI's stop triggered at 10:14am ($43.3529, -3.0%) — its second contrarian reversal-against-entry in this account's history, on top of a long run of prior stop-outs, consistent with the dilution overhang from AAOI's repeated equity raises (4th this year). VSAT and COHR remained open as of 10:30am, COHR making fresh highs.
+
+**Standing rule — AAOI excluded (added to both standing scan trigger prompts, 2026-12-01):** per explicit user instruction ("we're going to avoid AAOI going forward. that's a couple of contrarian moves for it and likely due to the dilution issue. rather run with COHR and other similar tech companies"), AAOI is excluded from new-entry candidacy going forward regardless of score/structure.
+
+**Standing rule — preferred sector corridors (added same instruction, plus follow-up "quantum and space systems would be interesting corridors as well"):** extra attention/favorable read, without relaxing any catalyst/scoring/sizing gate, for: (1) optoelectronics/photonics (COHR-like, e.g. LITE), (2) quantum computing (e.g. IONQ, RGTI, QBTS, QUBT, QTUM), (3) space systems (e.g. RKLB, ASTS, LUNR, VSAT itself).
