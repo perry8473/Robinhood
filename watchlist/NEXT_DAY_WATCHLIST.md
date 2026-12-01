@@ -1,51 +1,37 @@
-# Next-Day Watchlist — Overnight true-up, 2026-12-01
+# Next-Day Watchlist — After-hours build, 2026-12-01 (for 2026-12-02 trading)
 
 > **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain at the open before being treated as an actionable candidate.
 
-## Step 0 — held position defense check (8am true-up)
+## Step 0 — held position defense check (6pm build)
 
-No stock or options position held (confirmed fresh — VSAT's position from the 3pm cycle was already stopped out Monday at 3:26pm ET, -$3.74/-1.3%, nothing carried overnight). Nothing to defend.
+No stock or options position held (account flat since COHR's stop closed it out at 11:59am ET today, +$8.00/+3.1%). Nothing to defend.
 
-## 8am true-up — what changed overnight
+## Standing context carried into tomorrow (read this before anything else)
 
-**Market tone further improved:** VIX 20.68 — a new best print of the entire multi-week de-risking episode (down from Monday's close near 22). SPX/NDX pre-market quotes are stale (still showing Monday afternoon levels) — re-check live at the open.
+- **AAOI is excluded from new-entry candidacy** (standing rule added 2026-12-01, both standing scan triggers already updated) — do not surface or score it regardless of setup.
+- **Preferred sector corridors** (standing rule added 2026-12-01): extra attention/favorable read for (1) optoelectronics/photonics (COHR-like, e.g. LITE, IPGP), (2) quantum computing (IONQ, RGTI, QBTS, QUBT, QTUM), (3) space systems (RKLB, ASTS, LUNR, VSAT). Does not relax any catalyst/scoring/sizing gate.
+- **Open discussion, NOT a concluded standing rule yet:** the user is exploring a possible new parallel track — longer-horizon speculative positions in specific materials/technology niches (first examples: helium production, superconducting tape/wire materials). Still being designed (sizing, liquidity bar, catalyst requirement, execution authority all undecided as of tonight) — do not act on this track or treat any name in it as a candidate until the framework is explicitly settled with the user. Note for continuity: Helium One (HLOGF) and Helix Exploration (HHEXF) are both UK/AIM-listed OTC tickers **not available on this account** (confirmed via get_equity_quotes — 404 missing_instruments); NASDAQ-listed helium names worth checking once the track is defined: NEHC (New Era Helium), BSIN (Big Sky Industrial, promotional-heavy, verify closely), XOM/LIN as diversified majors with helium exposure. Superconducting tape/wire: AMSC (American Superconductor, NASDAQ) is the likely accessible pure-play — not yet verified tradable on this account.
 
-**AAOI/COHR standing watch (optoelectronics sector interest):** Both extending the week-long recovery notably further pre-market — AAOI $44.10 vs Monday's $42.08 close (+4.8%), COHR $253.83 vs $242.64 close (+4.6%). Context from overnight research: AAOI is now +31% over the past week, helped by chatter about a "$2.2B hyperscaler deal," but fighting a real overhang — a $550M share sale (AAOI's fourth equity raise this year), a genuine dilution concern. No fresh COHR-specific news found. Still a standing watch item, not a scored candidate — the 9:40am cycle applies its own Step 5/6 gate before treating either as live.
+## Today's after-close earnings reactions — a big, consequential slate
 
-**COHR — corrected framing (explicit user correction, 2026-12-01 morning):** Intraday 5-min bars look like a violent V-bounce (Nov 5 capitulation low $169.76, huge daily ranges since), but the user correctly pointed out the DAILY-CLOSE trend is what matters here and it's been genuinely persistent: $196.19 (11/25, the day we exited the COHR/LITE day-trade at ~$198) → $223.79 (11/27) → $242.64 (11/30) → ~$251 pre-market (12/1) — four straight sessions higher, +27% since that exit. Fresh context found this morning: Marvell (MRVL) has agreed to acquire Lumentum (LITE) in an all-stock deal, and MRVL reports earnings after today's close — a binary read-through event for the whole optical group tonight. This explains today's group-wide strength better than "just a bounce." Net read: real multi-session uptrend + real group tailwind, but still no COHR-specific catalyst (the MRVL/LITE deal and earnings are about those two names, not COHR directly) — so if it's still showing this structure at the open, it surfaces via the no-catalyst-but-compelling-structure path (approval required) rather than the confirmed-catalyst path, unless the 9:40am cycle turns up something COHR-specific.
-
-**VSAT — STRENGTHENED slightly, no new news needed:** pre-market $75.88 vs Monday's $73.82 close (+2.8%), continuing to climb past Monday's stop-out level ($73.785) on the same Barclays-upgrade catalyst (nothing fresher found overnight, and the thesis doesn't need daily news — it's a multi-day re-rating). Options read refreshed: the $75C 12/18 (18 DTE) still shows yesterday's stale close, mark $5.95/contract ($595) — still **FAILS** the $305 sizing cap; will need to re-check live once the options market opens, since premium will move with the stock.
-
-**SMMT — WEAKENED:** pre-market $19.73 vs Monday's $20.41 close (-3.3%), continuing the flat-top/fade pattern that set in Monday afternoon. Demoted — not worth re-chasing into a continued fade.
-
-**CBIO — UNCHANGED:** pre-market $19.53 vs $18.97 close (+3.0%), still climbing modestly, still no catalyst found after multiple WebSearch passes. Remains a no-catalyst candidate awaiting explicit approval, not auto-tradeable.
-
-**Overnight earnings reactions (Step 2/4):** Thin, consistent with recent themes — NIO beat ($0.06 vs -$0.03 est) but pre-market down ~4.5%; CPRT missed ($0.37 vs $0.39) and is down ~4.5% pre-market (miss-and-sold, consistent); CTRN missed badly (-$0.52 vs -$0.34 est) yet is marginally up pre-market, but on a very wide bid/ask spread ($41.10/$47.21) — thin, unreliable signal, not a real reaction read. None of these rise to candidate status.
-
-**Step 3b small-cap-tech shortlist:** Technology sector scan returned zero matches this morning — nothing to shortlist.
-
-**Asian/European overnight session:** No major overseas-exchange or overseas-press catalyst found on any watchlist name in this pass.
-
-## Carried-forward candidate — VSAT (explicit user instruction)
-
-**Revisit pre-market / at the 9:40am opening-bell cycle, evaluated fresh on its own merits — not a same-day re-chase.** Context: bought 4 sh @ $74.72 at the 3pm cycle on a confirmed catalyst (Barclays double-upgrade, Equalweight→Overweight, PT $49→$100, dated 2026-11-30) and an exceptionally clean all-day structure. A tight (~1.5%-below-entry) stop triggered at 3:26pm on a normal intraday wiggle; the stock recovered back above the stop level within the hour. The user's explicit instruction tonight: the Barclays-upgrade catalyst may still be gaining traction and hadn't fully played out — check VSAT fresh tomorrow morning (pre-market quote + structure) rather than treating today's stop-out as a closed book. Per the newly-added STOP WIDTH BY ENTRY CONTEXT rule, an early-morning re-entry (if the setup still qualifies) should get more downside room than today's late-day tight stop did.
-
-## Today's after-close earnings reactions
-
-A thin slate, but it continues the "beat-but-sold-off" macro pattern tracked across multiple sessions this month:
+The "beat-but-sold-off" macro pattern tracked across multiple sessions this month continued on several names tonight, but the slate also produced the single largest earnings pop seen this month (GTLB) and several other genuine beat-and-pop reactions. AH prices below use `last_non_reg_trade_price` as of ~6:05pm ET; all must be re-verified live at the open.
 
 | Ticker | EPS actual vs. est | AH reaction | Read |
 |---|---|---|---|
-| **RBRK** (Rubrik, $24.2B cap) | $0.27 vs $0.08 (also beat revenue, raised FY guidance) | **-12 to -14%** AH (~$99-107 vs $112.89 close) | Real double-beat-and-raise, but sold off hard — attributed to profit-taking after a big pre-earnings run (stock was already +24% over the prior week) and a priced-in ~11% implied move. Bearish reaction despite good fundamentals; not a long setup, and this account doesn't run a short/put practice on post-earnings fades. Note only, not actionable. |
-| **NNE** | -0.26 vs -0.29 (narrow beat) | ~-3.5% AH | Minor, same pattern. Not actionable. |
-| **CANG** | $0.03 vs -$0.35 (big relative beat) | ~-7.5% AH | Same pattern again. Not actionable. |
-| **PXS** (Pyxis Tankers) | $0.37 vs $0.24 (real beat, revenue also beat) | **+11-13% AH** (~$5.47-5.68 vs $4.93 close) | The one genuine positive reaction tonight. **Disqualified on liquidity**: $51.6M market cap, average volume only ~62-76K shares/day, **no listed options chain at all**. Too thin to size a real position — noting for completeness, not carrying forward as a candidate. |
+| **GTLB** (GitLab, ~$3.7B cap) | $0.24 vs $0.14 (large beat) | **+31.9% AH** ($60.99 vs $46.22 close) | The standout of the night by a wide margin. Could not pin down the specific driver via WebSearch tonight (index hadn't picked up same-day coverage yet) — freshness confidence: **HIGH on the price action itself** (real, large, and immediate), but the underlying "why" needs confirming at the 8am/9:40am cycles once wire coverage catches up. Top candidate for tomorrow, pending that confirmation and a live structure check. |
+| **CRNC** (Cerence, ~$230M cap) | -$0.04 vs $0.18 (miss) but up anyway | **+15.5% AH** ($7.84 vs $6.79 close) | Miss-but-pop is unusual — likely a revenue/guidance surprise not captured by the EPS line alone. Small-cap, thin — options chain exists (12/18 $8C, mark $0.40, OI 367/vol 386 — reasonable liquidity for the size) but this is small-cap enough to warrant the small-cap-tech-style caution even though it's not strictly Tech-sector-coded. Needs a fresh catalyst read at the open. |
+| **OOMA** (Ooma, ~$650M cap) | $0.36 vs $0.32 (beat) | **+13.0% AH** ($19.98 vs $17.68 close) | Clean beat-and-pop, smaller/thinner name. Options: 12/18 $20C, mark $0.45, OI only 22 — thin, likely fails the liquidity/OI checklist item even if everything else qualifies. |
+| **BOX** (Box Inc, ~$12B cap) | $0.44 vs $0.33 (beat) | **+8.2% AH** ($47.79 vs $44.16 close) | Clean beat-and-pop, more liquid/large-cap than the above. Worth a look at the open. |
+| **ASAN** (Asana, ~$3.6B cap) | $0.09 vs $0.03 (beat) | **+5.4% AH** ($10.01 vs $9.50 close) | Smaller beat-and-pop, modest magnitude. Lower priority than GTLB/BOX. |
+| **TCOM / NTAP** | Both beat | **+1.6% / +2.7% AH** | Modest positive reactions, not standout enough to prioritize over the above. |
+| **MRVL** (Marvell, ~$130B cap) | $1.11 vs $1.04 (beat) | **~flat AH** ($144.60 vs $144.93 close) | Oddly muted despite a real beat — no guidance detail found tonight. Notable because of the pending MRVL/LITE all-stock acquisition and the optical/photonics sector read-through we've been tracking (COHR, IPGP) — a flat MRVL reaction is itself a data point (no fresh enthusiasm to carry into the sector tomorrow on this specific catalyst). Re-check live at the open; relevant context for the preferred photonics corridor even though MRVL itself isn't a new-entry candidate here. |
+| **OKTA** (-12.8% AH), **CRDO** (-15.1% AH), **MDB** (-7.6% AH), **HQY** (-1.9% AH), **NCNO** (missed, -5.9% AH) | All beat except NCNO, which missed badly | Negative/bearish AH reactions despite beats on OKTA/CRDO/MDB/HQY — continuing this month's "beat-but-sold-off" pattern (RBRK, NNE, CANG earlier this week). Not long setups; this account doesn't run a short/put practice on post-earnings fades. Note only, not actionable. |
 
-## Tomorrow's scheduled earnings (2026-12-01)
+## Tomorrow's scheduled earnings (2026-12-02)
 
-**Before the open (AM):** NIO, CPRT, VSTS, CTRN, AMBR, MCTA, SPWR (unverified timing) — none yet reported, no tradeable catalyst exists until the actual print; NIO is the only large-cap name of note here.
+**Before the open (AM):** CBRL, SY, M, BNS, CXM, BMO, SIG, DCI, VFS, WDH — no large/notable names jump out; nothing yet reported, no tradeable catalyst until the actual print.
 
-**After the close (PM):** OKTA, MRVL, MDB, GTLB, BOX, NTAP, TCOM, CRDO, HQY, NCNO, ASAN, OOMA, CRNC, SNTI — OKTA and MRVL are the large-cap names worth tracking; today's broad tech rally had already priced in some anticipation on OKTA with no confirmed catalyst (per the 3pm cycle's catalyst-verdict), so tomorrow's actual print (after tomorrow's close) is the real event, not anything actionable before then.
+**After the close (PM):** SNOW, CRM, AI, AEO, BLBD, NTSK, FIVE, PHR, DSGX, TLYS, AOUT, RGCO, NOTVQ — **SNOW and CRM are the large-cap names worth tracking** for tomorrow's actual print (after tomorrow's close, so not actionable before then).
 
 ## Step 3 — scheduled macro events
 
@@ -53,25 +39,23 @@ No FOMC meeting, major CPI/PPI/jobs release, or legislative deadline identified 
 
 ## Step 4 — overnight follow-through on today's movers
 
-- **SMMT** — stalled/faded all afternoon after its morning run (high $20.60 ~noon, ~$19.94 by 3pm); no AH check performed this pass, re-verify at the open rather than assuming continuation either way.
-- **CBIO** — still no catalyst found despite continuing to climb through the day (~+40% by 3pm); remains a no-catalyst candidate awaiting approval if it's still live at the open.
-- Broad tech/cybersecurity rally (GOOG, PANW, CRWD, NET, SNOW, OKTA, ZS, STX, MSFT) — index-level move, VIX closed the day at its best level of the multi-week de-risking episode (21.97). Worth a quick re-check at the open for continuation vs. fade.
+Today was a strong, broadly positive session (SPX 7409, NDX 27534, both fresh highs; VIX 19.28, a new low for the multi-week de-risking stretch) with several big individual movers continuing to extend into after-hours trading:
 
-## Ranking for today's open (post-true-up)
+- **BE** (Bloom Energy) — closed +19.7% on the SpaceX 4.3GW fuel-cell/Starbase data-center catalyst (confirmed, real), continuing **+15.9% further AH** ($223.09 vs $192.42 close). Already extended two straight sessions (~+34% cumulative before today, more now) — per the DON'T-CHASE qualitative judgment, not proposing a chase even if it holds this level at the open; re-assess fresh if it bases rather than continues to run.
+- **CBRS** (Cerebras Systems) — closed +19.0% (no catalyst found at the 11am/12pm/3pm cycles today), continuing **+16.5% further AH** ($115.95 vs $99.56 close). Still no catalyst found as of tonight — check again at the open; a move this size with no identified driver is a real gap in our research, worth another WebSearch pass once more coverage exists.
+- **COHR** (Coherent) — our former position (closed +3.1% at 11:59am today), continuing to run **+6.5% further AH** ($258.40 vs $242.64 close) even after we exited. No COHR-specific catalyst found today either — this remains pure group-sympathy/technical strength (preferred photonics corridor). Worth watching fresh at the open; the no-catalyst-approval gate still applies if it resurfaces as a candidate.
+- **IPGP** (IPG Photonics, preferred corridor) — closed +7.6% on the Lumibird-deal analyst commentary (real catalyst, confirmed), roughly flat into AH ($71.06 vs $71.26 last regular print). User explicitly passed on this one today at the 12pm cycle — carry forward as a corridor watch item, not a candidate, unless something changes materially.
+- **Crypto basket** — broad rally held through the close: COIN +7.0%, MSTR +7.4%, MARA +8.3%, RIOT +6.0%, CLSK +7.4%, HUT +16.2% (standout), BMNR +5.7%, HOOD +7.7%, CORZ +4.0%. No name-specific catalyst identified all day — broad-basket move, not individually scored.
+- **VSAT** — our other former position (closed +0.3% at 11:24am today on the trailed stop), continuing modestly **+2.5% further AH** ($75.66 vs $73.82 yesterday's close). Barclays-upgrade catalyst still presumably intact; preferred space-systems corridor. Watch fresh at the open.
 
-1. **VSAT** — top candidate, strengthened overnight (continuing to climb past yesterday's stop level, same catalyst intact). Re-verify live structure at the open; per the STOP WIDTH BY ENTRY CONTEXT rule, if re-entered this is an early-stage-of-day entry and should get more downside room than yesterday's late-day tight stop.
-2. **COHR** — four straight sessions of higher closes since 11/25 ($196→$224→$243→~$251), a real multi-day uptrend plus a fresh group tailwind (MRVL's pending all-stock acquisition of LITE, MRVL earnings tonight as sector read-through). No COHR-specific catalyst though — surface at the open per the no-catalyst-candidate path if structure still holds, not auto-tradeable. **AAOI** — same standing watch, extending further pre-market too, mixed bullish(deal chatter)/bearish(dilution) context specifically on AAOI.
-3. **CBIO** — no-catalyst candidate, carried forward, awaiting approval only.
-4. **SMMT** — demoted, continuing to fade; not a re-chase candidate.
-5. Nothing else cleared both a confirmed catalyst and adequate liquidity — RBRK/NNE/CANG real-catalyst-but-bearish, PXS real-catalyst-but-illiquid, CTRN unreliable thin pre-market read.
-6. Standard 9:40am full sweep will cover the rest of the board fresh.
+## Ranking for tomorrow's open
 
-**Options note:** VSAT's $75C 12/18 (18 DTE) still shows yesterday's stale close, mark $5.95/contract ($595) — still FAILS the $305 sizing cap; re-check live once the options market opens. No other candidate today has a listed options chain worth checking (PXS has none; RBRK/NNE/CANG/CBIO are not long/scoreable candidates).
+1. **GTLB** — top candidate. Massive, clean beat-and-raise AH pop (+31.9%); needs same-day news confirmation of the specific driver (not found via WebSearch tonight) and a live structure check at the open before scoring. Options: 12/18 $60C exists (mark $0.90 as of today's regular-session close, OI 5529/vol 169 — decent liquidity by OI, but this price is PRE-earnings and must be re-quoted live once the market opens; the stock itself is now well above this strike's prior reference point).
+2. **BE** — real, confirmed catalyst, but already extended two sessions running (+34%+ cumulative) and continuing further AH. Not proposing a chase; re-assess only if it bases cleanly rather than running further.
+3. **CBRS** — large, continuing move with no catalyst found despite three passes today. Needs one more catalyst check at the open; if still no catalyst, stays in the no-catalyst-approval bucket at best.
+4. **CRNC / OOMA / BOX / ASAN** — smaller beat-and-pop reactions, worth a quick live check each at the open but not pre-ranked above GTLB/BE/CBRS. CRNC and OOMA both have thin options liquidity (OI 367/22 respectively) — stock-only likely if pursued.
+5. **COHR / IPGP / VSAT** — preferred-corridor names continuing to run without a fresh name-specific catalyst; standing watch items, not auto-tradeable candidates, per the no-catalyst-approval gate.
+6. **MRVL** — no action; flat reaction despite a beat, relevant only as sector context for the photonics corridor.
+7. Standard 9:40am full sweep will cover the rest of the board fresh, including whatever AM earnings (CBRL, M, BNS, etc.) look like once they report.
 
-## 9:40am-10:30am morning session outcome, and new standing preferences (explicit user instruction, 2026-12-01)
-
-VSAT, AAOI, and COHR all opened weak/choppy at 9:40am (VSAT briefly traded below Monday's close, AAOI round-tripped its whole pre-market gap) but cleanly reversed by 9:50am. VSAT was re-entered per its confirmed catalyst (4 sh @ $75.35, stop $72.50 — early-stage entry, wider stop per STOP WIDTH BY ENTRY CONTEXT). AAOI and COHR had no name-specific catalyst and were surfaced for approval; user approved both (COHR 1 sh @ $257.00, AAOI 5 sh @ $44.6973 avg), with user-specified -3% stops (COHR $249.30, AAOI $43.36). AAOI's stop triggered at 10:14am ($43.3529, -3.0%) — its second contrarian reversal-against-entry in this account's history, on top of a long run of prior stop-outs, consistent with the dilution overhang from AAOI's repeated equity raises (4th this year). VSAT and COHR remained open as of 10:30am, COHR making fresh highs.
-
-**Standing rule — AAOI excluded (added to both standing scan trigger prompts, 2026-12-01):** per explicit user instruction ("we're going to avoid AAOI going forward. that's a couple of contrarian moves for it and likely due to the dilution issue. rather run with COHR and other similar tech companies"), AAOI is excluded from new-entry candidacy going forward regardless of score/structure.
-
-**Standing rule — preferred sector corridors (added same instruction, plus follow-up "quantum and space systems would be interesting corridors as well"):** extra attention/favorable read, without relaxing any catalyst/scoring/sizing gate, for: (1) optoelectronics/photonics (COHR-like, e.g. LITE), (2) quantum computing (e.g. IONQ, RGTI, QBTS, QUBT, QTUM), (3) space systems (e.g. RKLB, ASTS, LUNR, VSAT itself).
+**Options note:** GTLB's 12/18 $60C is the only one of tonight's names with meaningfully real open interest (5529) — everything else checked (CRNC $8C: OI 367; OOMA $20C: OI 22) is thinner. All premiums quoted above reflect today's regular-session close (options don't trade after-hours) and must be re-verified live once the market opens before any sizing decision.
