@@ -1,10 +1,28 @@
-# Next-Day Watchlist — After-hours build, 2026-12-01
+# Next-Day Watchlist — Overnight true-up, 2026-12-01
 
-> **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain at the open before being treated as an actionable candidate. Asian/European overnight-session news has NOT been checked yet at this hour (this build fires before those sessions open) — that is the ~8:00am overnight true-up routine's job.
+> **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain at the open before being treated as an actionable candidate.
 
-## Step 0 — held position defense check
+## Step 0 — held position defense check (8am true-up)
 
-No stock or options position held (confirmed fresh — VSAT's position from the 3pm cycle was already stopped out at 3:26pm ET, -$3.74/-1.3%, nothing carried into the evening). Nothing to defend.
+No stock or options position held (confirmed fresh — VSAT's position from the 3pm cycle was already stopped out Monday at 3:26pm ET, -$3.74/-1.3%, nothing carried overnight). Nothing to defend.
+
+## 8am true-up — what changed overnight
+
+**Market tone further improved:** VIX 20.68 — a new best print of the entire multi-week de-risking episode (down from Monday's close near 22). SPX/NDX pre-market quotes are stale (still showing Monday afternoon levels) — re-check live at the open.
+
+**AAOI/COHR standing watch (optoelectronics sector interest):** Both extending the week-long recovery notably further pre-market — AAOI $44.10 vs Monday's $42.08 close (+4.8%), COHR $253.83 vs $242.64 close (+4.6%). Context from overnight research: AAOI is now +31% over the past week, helped by chatter about a "$2.2B hyperscaler deal," but fighting a real overhang — a $550M share sale (AAOI's fourth equity raise this year), a genuine dilution concern. No fresh COHR-specific news found. Still a standing watch item, not a scored candidate — the 9:40am cycle applies its own Step 5/6 gate before treating either as live.
+
+**VSAT — STRENGTHENED slightly, no new news needed:** pre-market $75.88 vs Monday's $73.82 close (+2.8%), continuing to climb past Monday's stop-out level ($73.785) on the same Barclays-upgrade catalyst (nothing fresher found overnight, and the thesis doesn't need daily news — it's a multi-day re-rating). Options read refreshed: the $75C 12/18 (18 DTE) still shows yesterday's stale close, mark $5.95/contract ($595) — still **FAILS** the $305 sizing cap; will need to re-check live once the options market opens, since premium will move with the stock.
+
+**SMMT — WEAKENED:** pre-market $19.73 vs Monday's $20.41 close (-3.3%), continuing the flat-top/fade pattern that set in Monday afternoon. Demoted — not worth re-chasing into a continued fade.
+
+**CBIO — UNCHANGED:** pre-market $19.53 vs $18.97 close (+3.0%), still climbing modestly, still no catalyst found after multiple WebSearch passes. Remains a no-catalyst candidate awaiting explicit approval, not auto-tradeable.
+
+**Overnight earnings reactions (Step 2/4):** Thin, consistent with recent themes — NIO beat ($0.06 vs -$0.03 est) but pre-market down ~4.5%; CPRT missed ($0.37 vs $0.39) and is down ~4.5% pre-market (miss-and-sold, consistent); CTRN missed badly (-$0.52 vs -$0.34 est) yet is marginally up pre-market, but on a very wide bid/ask spread ($41.10/$47.21) — thin, unreliable signal, not a real reaction read. None of these rise to candidate status.
+
+**Step 3b small-cap-tech shortlist:** Technology sector scan returned zero matches this morning — nothing to shortlist.
+
+**Asian/European overnight session:** No major overseas-exchange or overseas-press catalyst found on any watchlist name in this pass.
 
 ## Carried-forward candidate — VSAT (explicit user instruction)
 
@@ -37,10 +55,13 @@ No FOMC meeting, major CPI/PPI/jobs release, or legislative deadline identified 
 - **CBIO** — still no catalyst found despite continuing to climb through the day (~+40% by 3pm); remains a no-catalyst candidate awaiting approval if it's still live at the open.
 - Broad tech/cybersecurity rally (GOOG, PANW, CRWD, NET, SNOW, OKTA, ZS, STX, MSFT) — index-level move, VIX closed the day at its best level of the multi-week de-risking episode (21.97). Worth a quick re-check at the open for continuation vs. fade.
 
-## Ranking for tomorrow's open
+## Ranking for today's open (post-true-up)
 
-1. **VSAT** — carried forward per explicit user instruction; re-verify catalyst/structure fresh at the open or pre-market.
-2. Nothing else cleared both a confirmed catalyst and adequate liquidity tonight — RBRK/NNE/CANG are real-catalyst but bearish-and-not-actionable, PXS is real-catalyst-but-illiquid.
-3. Standard 9:40am full sweep will cover the rest of the board fresh.
+1. **VSAT** — top candidate, strengthened overnight (continuing to climb past yesterday's stop level, same catalyst intact). Re-verify live structure at the open; per the STOP WIDTH BY ENTRY CONTEXT rule, if re-entered this is an early-stage-of-day entry and should get more downside room than yesterday's late-day tight stop.
+2. **AAOI/COHR** — standing watch only, both extending further pre-market; not scored, mixed bullish(deal chatter)/bearish(dilution) context on AAOI specifically.
+3. **CBIO** — no-catalyst candidate, carried forward, awaiting approval only.
+4. **SMMT** — demoted, continuing to fade; not a re-chase candidate.
+5. Nothing else cleared both a confirmed catalyst and adequate liquidity — RBRK/NNE/CANG real-catalyst-but-bearish, PXS real-catalyst-but-illiquid, CTRN unreliable thin pre-market read.
+6. Standard 9:40am full sweep will cover the rest of the board fresh.
 
-**Options note:** VSAT's listed chain was already checked at the 3pm cycle (nearest liquid expiration 2026-12-18, 18 DTE) — the ATM $75C premium (~$645/contract) exceeded the $305 sizing cap; re-check pricing fresh if VSAT re-qualifies tomorrow, since premium will have moved with the stock. No other candidate tonight has a listed options chain worth checking (PXS has none; RBRK/NNE/CANG are not long candidates).
+**Options note:** VSAT's $75C 12/18 (18 DTE) still shows yesterday's stale close, mark $5.95/contract ($595) — still FAILS the $305 sizing cap; re-check live once the options market opens. No other candidate today has a listed options chain worth checking (PXS has none; RBRK/NNE/CANG/CBIO are not long/scoreable candidates).
