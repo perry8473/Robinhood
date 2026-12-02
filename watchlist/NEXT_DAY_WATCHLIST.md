@@ -6,6 +6,15 @@
 
 No stock or options position held (confirmed fresh at 8am — account has been flat since COHR's stop closed it out at 11:59am ET yesterday). Nothing to defend.
 
+## TODAY ONLY (2026-12-02) — temporary confidence bar change
+
+Per explicit user instruction (user away from desk all day, unavailable for timely approval): the main **STOCK TRADES confidence bar is 80 today, not the usual 85.** This is a one-day exception only — revert to 85 automatically starting tomorrow (2026-12-03) without needing a reminder. Scope is narrow and explicit:
+- Applies only to the primary STOCK TRADES scoring threshold.
+- Does **NOT** apply to small-cap-tech candidates — those remain fully excluded from autonomous execution regardless of score, per explicit instruction ("no small cap tech today") and the existing standing carve-out.
+- Does **NOT** touch the no-catalyst-candidate approval gate — that's a confirmed-catalyst requirement, not a confidence threshold, and still requires explicit user approval before any execution regardless of how clean a no-catalyst setup looks.
+- Does **NOT** change the Exceptional Small-Deal Exception's own separate 80-bar-with-conditions (sub-$100 position, one at a time, genuinely exceptional) — that rule is unchanged and independent of this one.
+- Options trades are governed by the pass/fail 13-item checklist, not a numeric score, so nothing changes there.
+
 ## AAOI/COHR standing watch (optoelectronic sector interest)
 
 Both fading pre-market this morning: **AAOI** $41.60 vs yesterday's $43.80 close (-5.0%) — excluded from new-entry candidacy per the 2026-12-01 standing rule regardless. **COHR** $254.67 vs yesterday's $265.86 close (-4.2%) — our former position, giving back some of yesterday's continued AH strength. No fresh overnight news found on either. Standing watch only, not a trade signal; the 9:40am cycle applies its own Step 5/6 gate.
