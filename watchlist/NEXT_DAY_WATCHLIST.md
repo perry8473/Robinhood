@@ -1,10 +1,16 @@
-# Next-Day Watchlist — After-hours build, 2026-12-01 (for 2026-12-02 trading)
+# Next-Day Watchlist — Overnight true-up, 2026-12-02
 
 > **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain at the open before being treated as an actionable candidate.
 
-## Step 0 — held position defense check (6pm build)
+## Step 0 — held position defense check (8am true-up)
 
-No stock or options position held (account flat since COHR's stop closed it out at 11:59am ET today, +$8.00/+3.1%). Nothing to defend.
+No stock or options position held (confirmed fresh at 8am — account has been flat since COHR's stop closed it out at 11:59am ET yesterday). Nothing to defend.
+
+## AAOI/COHR standing watch (optoelectronic sector interest)
+
+Both fading pre-market this morning: **AAOI** $41.60 vs yesterday's $43.80 close (-5.0%) — excluded from new-entry candidacy per the 2026-12-01 standing rule regardless. **COHR** $254.67 vs yesterday's $265.86 close (-4.2%) — our former position, giving back some of yesterday's continued AH strength. No fresh overnight news found on either. Standing watch only, not a trade signal; the 9:40am cycle applies its own Step 5/6 gate.
+
+## 8am true-up — what changed overnight
 
 ## Standing context carried into tomorrow (read this before anything else)
 
@@ -18,7 +24,7 @@ The "beat-but-sold-off" macro pattern tracked across multiple sessions this mont
 
 | Ticker | EPS actual vs. est | AH reaction | Read |
 |---|---|---|---|
-| **GTLB** (GitLab, ~$3.7B cap) | $0.24 vs $0.14 (large beat) | **+31.9% AH** ($60.99 vs $46.22 close) | The standout of the night by a wide margin. Could not pin down the specific driver via WebSearch tonight (index hadn't picked up same-day coverage yet) — freshness confidence: **HIGH on the price action itself** (real, large, and immediate), but the underlying "why" needs confirming at the 8am/9:40am cycles once wire coverage catches up. Top candidate for tomorrow, pending that confirmation and a live structure check. |
+| **GTLB** (GitLab, ~$3.7B cap) | $0.24 vs ~$0.20 consensus (confirmed beat) | **+27.0% pre-market** ($60.40 vs $47.57 close) — holding most of last night's pop | **STRENGTHENED — catalyst now fully confirmed.** Revenue $293.6M, +20.2% YoY, 4.1% above guidance; record $100M bookings quarter; net ARR growth accelerated to 56%; dollar-based net retention 119%; FY2027 revenue guidance raised to $1.156-1.158B, adjusted EPS guidance raised to $0.90-0.91. Analysts already raising price targets to $73-75 (stock at $60.40 — real room above). Freshness confidence: **HIGH**, fully dated and sourced. Top candidate for the open, pending a live structure check. |
 | **CRNC** (Cerence, ~$230M cap) | -$0.04 vs $0.18 (miss) but up anyway | **+15.5% AH** ($7.84 vs $6.79 close) | Miss-but-pop is unusual — likely a revenue/guidance surprise not captured by the EPS line alone. Small-cap, thin — options chain exists (12/18 $8C, mark $0.40, OI 367/vol 386 — reasonable liquidity for the size) but this is small-cap enough to warrant the small-cap-tech-style caution even though it's not strictly Tech-sector-coded. Needs a fresh catalyst read at the open. |
 | **OOMA** (Ooma, ~$650M cap) | $0.36 vs $0.32 (beat) | **+13.0% AH** ($19.98 vs $17.68 close) | Clean beat-and-pop, smaller/thinner name. Options: 12/18 $20C, mark $0.45, OI only 22 — thin, likely fails the liquidity/OI checklist item even if everything else qualifies. |
 | **BOX** (Box Inc, ~$12B cap) | $0.44 vs $0.33 (beat) | **+8.2% AH** ($47.79 vs $44.16 close) | Clean beat-and-pop, more liquid/large-cap than the above. Worth a look at the open. |
@@ -48,14 +54,18 @@ Today was a strong, broadly positive session (SPX 7409, NDX 27534, both fresh hi
 - **Crypto basket** — broad rally held through the close: COIN +7.0%, MSTR +7.4%, MARA +8.3%, RIOT +6.0%, CLSK +7.4%, HUT +16.2% (standout), BMNR +5.7%, HOOD +7.7%, CORZ +4.0%. No name-specific catalyst identified all day — broad-basket move, not individually scored.
 - **VSAT** — our other former position (closed +0.3% at 11:24am today on the trailed stop), continuing modestly **+2.5% further AH** ($75.66 vs $73.82 yesterday's close). Barclays-upgrade catalyst still presumably intact; preferred space-systems corridor. Watch fresh at the open.
 
-## Ranking for tomorrow's open
+## Ranking for today's open (post-true-up)
 
-1. **GTLB** — top candidate. Massive, clean beat-and-raise AH pop (+31.9%); needs same-day news confirmation of the specific driver (not found via WebSearch tonight) and a live structure check at the open before scoring. Options: 12/18 $60C exists (mark $0.90 as of today's regular-session close, OI 5529/vol 169 — decent liquidity by OI, but this price is PRE-earnings and must be re-quoted live once the market opens; the stock itself is now well above this strike's prior reference point).
-2. **BE** — real, confirmed catalyst, but already extended two sessions running (+34%+ cumulative) and continuing further AH. Not proposing a chase; re-assess only if it bases cleanly rather than running further.
-3. **CBRS** — large, continuing move with no catalyst found despite three passes today. Needs one more catalyst check at the open; if still no catalyst, stays in the no-catalyst-approval bucket at best.
-4. **CRNC / OOMA / BOX / ASAN** — smaller beat-and-pop reactions, worth a quick live check each at the open but not pre-ranked above GTLB/BE/CBRS. CRNC and OOMA both have thin options liquidity (OI 367/22 respectively) — stock-only likely if pursued.
-5. **COHR / IPGP / VSAT** — preferred-corridor names continuing to run without a fresh name-specific catalyst; standing watch items, not auto-tradeable candidates, per the no-catalyst-approval gate.
-6. **MRVL** — no action; flat reaction despite a beat, relevant only as sector context for the photonics corridor.
-7. Standard 9:40am full sweep will cover the rest of the board fresh, including whatever AM earnings (CBRL, M, BNS, etc.) look like once they report.
+1. **GTLB** — **STRENGTHENED**, now the clear top candidate. Real, fully-confirmed beat-and-raise (see table above), holding +27.0% pre-market after a +31.9% AH pop. Options: 12/18 $60C, mark $0.90 ($90/contract — comfortably inside the $305 sizing cap), OI 5596/vol 169 — decent liquidity, PRELIMINARY pricing only (options don't trade pre-market; must be re-quoted live once the market opens, and the stock is now well above this strike).
+2. **CRNC** — **STRENGTHENED**, still extending pre-market (+12.7% vs y-day's close, now $8.07). Small-cap, thin options (OI 367) — stock-only likely.
+3. **OOMA** — **STRENGTHENED**, still extending pre-market (+13.1%, now $20.43). Options very thin (OI 22) — stock-only.
+4. **BOX / ASAN** — modest continuation (+3.1% / +4.4% pre-market). Lower priority than the above three.
+5. **BE** — **WEAKENED slightly** — pulling back -4.1% pre-market ($217.98 vs $227.22 close) after two sessions of massive extension. Real catalyst, but already extended; not proposing a chase, consistent with yesterday's call. Re-assess only if it bases cleanly.
+6. **CBRS** — **WEAKENED slightly**, pulling back -2.9% pre-market, still no catalyst found despite four passes now (3 yesterday + this morning). Stays out of scoring until a catalyst surfaces.
+7. **COHR / IPGP / VSAT** — all fading pre-market this morning (COHR -4.2%, VSAT -3.9%, IPGP flat) after yesterday's strength. Preferred-corridor standing watch items, no fresh name-specific catalyst — not auto-tradeable.
+8. **AAOI** — excluded from new-entry candidacy per standing rule; fading -5.0% pre-market, noted for completeness only.
+9. **MRVL** — no action; flat yesterday despite a beat, relevant only as sector context for the photonics corridor.
+10. **Pre-market small-cap-tech shortlist (Step 3b):** zero matches this morning — nothing to add.
+11. Standard 9:40am full sweep will cover the rest of the board fresh, including this morning's AM earnings reporters (CBRL, SIG, M, BNS, BMO, DCI all beat; SY, VFS, WDH missed/mixed — none rise to candidate status, thin/non-notable names).
 
-**Options note:** GTLB's 12/18 $60C is the only one of tonight's names with meaningfully real open interest (5529) — everything else checked (CRNC $8C: OI 367; OOMA $20C: OI 22) is thinner. All premiums quoted above reflect today's regular-session close (options don't trade after-hours) and must be re-verified live once the market opens before any sizing decision.
+**Options note:** GTLB's 12/18 $60C remains the strongest options read of the group (OI 5596). CRNC ($8C, OI 367) and OOMA ($20C, OI 22) are both thinner — stock-only likely if pursued. All premiums quoted reflect yesterday's regular-session close (options don't trade pre-market) and must be re-verified live once the market opens before any sizing decision.
