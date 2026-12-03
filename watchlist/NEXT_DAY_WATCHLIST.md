@@ -1,14 +1,18 @@
-# Next-Day Watchlist — After-hours build, 2026-12-02 (for trading day 2026-12-03)
+# Next-Day Watchlist — Overnight true-up, 2026-12-03
 
-> **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain at the open before being treated as an actionable candidate. Asian and European overnight-session news has **NOT** been checked yet at this hour — that is the job of the ~8:00am overnight true-up routine that updates this same file before the open.
+> **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain at the open before being treated as an actionable candidate.
 
-## Step 0 — held position defense check (6pm routine)
+## Step 0 — held position defense check (8am true-up)
 
-**GTLB held** (5 sh @ $53.09 avg, entered this morning). Closed the regular session at $53.69, trading **$53.10 after-hours** (bid $53.00 / ask $53.70) as of ~6:06pm ET. Resting regular-hours stop is $51.00/$50.00 — current price is well above the trigger, no defense needed. OOMA (today's other entry) was stopped out at 1:00pm ET today at $19.21, already closed — nothing to defend there.
+**GTLB held** (5 sh @ $53.09 avg). Trading **$52.92 pre-market** (bid $52.71 / ask $53.49) as of ~8:52am ET, down modestly from yesterday's $53.71 close but well above the $51.00/$50.00 resting stop — no defense needed. Overall market tone has softened overnight: VIX up to 21.76 (from ~18.4 yesterday afternoon), SPX/NDX roughly flat.
 
-## Today-only exception note (does NOT carry into tomorrow)
+## Standing watch — AAOI / COHR (optoelectronic sector interest)
 
-Today's temporary 80-confidence STOCK TRADES bar (vs. the usual 85) and the "no further entries after ~1:30pm" instruction were both explicitly scoped to today only (user away from desk). **Both auto-revert tomorrow (2026-12-03)** — back to the normal 85 bar and normal autonomous-entry authorization, no reminder needed.
+Both fading modestly pre-market: **AAOI** $41.70 vs yesterday's $43.00 close (-3.0%). **COHR** $254.40 vs yesterday's $260.64 close (-2.4%). No fresh overnight catalyst found on either (get_equity_news unavailable this session — WebSearch substitute not run for these two tonight given no unusual move to explain). AAOI remains excluded from new-entry candidacy per the standing 2026-12-01 rule regardless. Standing watch only, not a trade signal.
+
+## Yesterday's one-day exceptions — already reverted
+
+Yesterday's temporary 80-confidence STOCK TRADES bar and "no further entries" instruction were explicitly scoped to 2026-12-02 only. **Both have auto-reverted as of today** — normal 85-bar / normal autonomous-entry authorization applies at the 9:40am opening-bell cycle, no reminder needed.
 
 ## Today's after-close earnings reactions — a big, consequential PM slate
 
@@ -46,32 +50,62 @@ No FOMC meeting, major CPI/PPI/jobs release, or legislative deadline identified 
 - **BOX** — closed +9.5% today (earnings beat, flagged at the 3pm cycle); not re-checked after-hours tonight, carry forward as a liquid beat-and-pop name to re-verify at the open.
 - **Crypto basket** — continued strength into the close: CLSK +8.4%, HUT +5.5%, RIOT +4.1%, MARA +2.9%, HOOD +1.9%, CORZ +2.6%, COIN -1.3%, MSTR -1.1%, BMNR -0.3%. Broad-basket move, not individually catalyzed.
 
-## Ranking for tomorrow's open
+## Overnight/pre-market true-up — status of last night's candidates
 
-1. **SNOW** — top bullish candidate. Real, fresh, fully-confirmed beat-and-raise with accelerating growth. Large/liquid.
-2. **CRM** — top bearish/put candidate. Real, fresh, confirmed weak-guidance reaction on a mega-cap, very liquid.
-3. **AEO** — bearish/put candidate, real catalyst (comps miss + cautious guidance despite EPS beat), decent liquidity.
-4. **AI** — bearish/put candidate, real catalyst (guidance withdrawn), but already down ~20% AH — check for stabilization vs. further follow-through before treating as fresh.
-5. **FIVE** — bullish, real catalyst, clean beat, smaller magnitude than SNOW.
-6. **NWL** — carried forward from today, real catalyst (analyst upgrade), never acted on due to today's no-entries instruction — fresh look warranted.
-7. **NTSK / AOUT** — bullish beats, smaller/less-established names — verify liquidity and options before scoring.
-8. **ARGX** — real catalyst (trial win) but at an all-time high — elevated-risk entry, re-verify structure, don't chase.
-9. **BOX** — carried forward from today's beat-and-pop, re-verify at the open.
-10. **CXM** — bearish, smaller-cap, lower priority.
-11. **DSGX, PHR** — unclear/no actionable read; skip unless something clarifies at the open.
-12. **DG, KR** — tomorrow's AM earnings, not yet reported — watch for a fresh gap once they print.
-13. GTLB (held) and today's other names (AAOI excluded, COHR/IPGP/VSAT preferred-corridor watch) continue per existing standing-rule treatment — the 9:40am opening-bell cycle (back to normal 85-bar/normal autonomous authority tomorrow) will cover the full board fresh.
+Pre-market prices below vs. yesterday's (2026-12-02) regular-session close, as of ~8:52am ET. All thin/pre-market prints — re-verify live at the open.
 
-## Options note (preliminary, NOT live quotes — options don't trade after-hours; re-verify everything live once the market opens)
+| Ticker | Last night's AH move | Pre-market now | Status |
+|---|---|---|---|
+| **SNOW** | +6.8% AH | $311.00 (+4.1%) | UNCHANGED — still holding a strong gain, pulled back slightly off last night's AH peak ($320) but catalyst (beat-and-raise) intact. |
+| **NTSK** | +13.8% AH | $32.57 (**+15.0%**) | **STRENGTHENED** — extending further overnight, now the single largest % mover on the list. Still need to verify liquidity/options live. |
+| **AOUT** | +12.1% AH | $19.99 (+10.2%) | UNCHANGED — holding most of its gain. |
+| **CRM** | -10-11% AH | $175.16 (-8.9%) | UNCHANGED — bearish thesis intact, no stabilization. |
+| **AEO** | -13.6% AH | $19.30 (-8.1%) | UNCHANGED — bearish thesis intact. |
+| **AI** | -17 to -20% AH | $8.79 (-19.9%) | UNCHANGED — still down hard, no stabilization yet. |
+| **ARGX** | +16.7% (day) | $1,166.52 (+1.8% vs. close) | STRENGTHENED slightly — still extending at an all-time high; elevated-risk-entry flag stands. |
+| **FIVE** | +4.1% AH | $216.80 (+4.6%) | UNCHANGED — holding. |
+| **NWL** | +20.3% (day) | $6.92 (flat, +0.3%) | **WEAKENED** — no further continuation overnight; catalyst now a day old, lower priority than fresh movers. |
+| **BOX** | +9.5% (day) | $49.33 (-0.4%) | **WEAKENED** — lost momentum, flat/slightly down overnight. |
+| **CXM** | -9.5% AH | Stale quote (no fresh pre-market print) | Data gap — re-check live at the open. |
+| **DSGX, PHR** | Unclear | Not re-checked | Still no actionable read — skip unless something clarifies at the open. |
 
-Checked the top 5 ranked candidates against the options chain (nearest expiration in the 7-30 DTE window was 2026-12-18, 16 DTE, for all five):
+### New this morning — DG and KR (both reported before the open today, both "beat-but-sold-off")
+
+| Ticker | EPS actual vs. est | Pre-market reaction | Read |
+|---|---|---|---|
+| **DG** (Dollar General, large-cap) | $1.49 vs $1.40 (beat) | **-4.0%** ($128.00 vs $133.32 close) | Real/fresh/confirmed catalyst (verified earnings print), but selling off despite the beat — continuing this month's "beat-but-sold-off" pattern. Bearish/put-thesis candidate, large/liquid. |
+| **KR** (Kroger, large-cap) | $1.23 vs $1.17 (beat) | **-2.2%** ($65.49 vs $66.94 close) | Same pattern — beat but fading. Bearish/put-thesis candidate, large/liquid. |
+
+PVH ($2.87 vs $2.60, big beat), CM/RY/TD (Canadian banks, modest beats), HRL (slight miss) also reported this morning — none show a large enough pre-market reaction to rank above DG/KR.
+
+## Ranking for today's open (post-true-up)
+
+1. **SNOW** — top bullish candidate, unchanged, strong confirmed beat-and-raise.
+2. **NTSK** — **promoted**, now the strongest % mover (+15.0% pre-market, still extending). Verify liquidity/options live before scoring.
+3. **CRM** — top bearish/put candidate, unchanged, weak guidance intact.
+4. **AEO** — bearish/put candidate, unchanged.
+5. **DG** — **new**, bearish/put candidate, fresh confirmed earnings reaction (beat-but-sold-off), large/liquid.
+6. **AI** — bearish/put candidate, unchanged, but already down ~20% — watch for stabilization vs. further follow-through.
+7. **AOUT** — bullish, unchanged, smaller-cap.
+8. **KR** — new, bearish/put candidate, same beat-but-sold-off pattern as DG, slightly smaller reaction.
+9. **FIVE** — bullish, unchanged, holding.
+10. **ARGX** — real catalyst but at an all-time high — elevated-risk entry, don't chase.
+11. **NWL** — demoted, no overnight continuation, catalyst a day old.
+12. **BOX** — demoted, lost momentum.
+13. **CXM, DSGX, PHR** — unclear/stale, skip unless clarified at the open.
+14. GTLB (held) and the AAOI/COHR standing watch continue per existing standing-rule treatment — the 9:40am opening-bell cycle (normal 85-bar, normal autonomous authority) will cover the full board fresh.
+
+## Options note (preliminary, NOT live quotes — options don't trade pre-market; re-verify everything live once the market opens)
+
+Refreshed/added reads for the top candidates (nearest expiration in the 7-30 DTE window remains 2026-12-18 for all):
 
 | Ticker | Contract (12/18 exp) | Last-close premium | OI / Vol | Structural read |
 |---|---|---|---|---|
-| SNOW | $320C | $13.80 mark ($1,380/contract) | 4,835 / 248 | **FAIL — premium** far exceeds the current ~$302 sizing cap. |
-| CRM | $170P | $2.775 mark ($277.50/contract) | 4,587 / 1,878 | **PASS structurally** — under cap, good OI/volume, DTE in window. Direction bearish (put). |
-| AEO | $19P | $0.79 mark ($79/contract) | 380 / 32 | **PASS structurally** — well under cap, DTE in window; OI moderate, volume thin at tonight's close (expect more intraday). Direction bearish (put). |
-| AI | $9P | $0.18 mark ($18/contract) | 22 / 8,341 | **PASS on premium/DTE** but OI is very thin (22) — flag as a liquidity concern despite today's elevated volume. Direction bearish (put). |
-| FIVE | $220C | $6.40 mark ($640/contract) | 451 / 1,099 | **FAIL — premium** exceeds the ~$302 sizing cap. |
+| SNOW | $320C | $13.80 mark ($1,380/contract) | 4,835 / 248 | **FAIL — premium** exceeds the ~$302 sizing cap. |
+| CRM | $170P | $2.775 mark ($277.50/contract) | 4,587 / 1,878 | **PASS structurally** — under cap, good OI/volume. Bearish (put). |
+| AEO | $19P | $0.79 mark ($79/contract) | 380 / 32 | **PASS structurally** — under cap; OI moderate, volume thin. Bearish (put). |
+| AI | $9P | $0.18 mark ($18/contract) | 22 / 8,341 | **PASS on premium/DTE** but OI very thin (22) — liquidity flag. Bearish (put). |
+| FIVE | $220C | $6.40 mark ($640/contract) | 451 / 1,099 | **FAIL — premium** exceeds the sizing cap. |
+| **DG** (new) | $128P | $3.665 mark ($366.50/contract) | **2** / 0 | **FAIL — premium over cap AND open interest essentially zero (2).** Stock-only if pursued. |
 
-All five have listed chains with no structural blocker beyond the two premium fails (SNOW, FIVE) — those would need the stock-only route if pursued. CRM is the cleanest options-eligible read of the group. AOUT, NTSK, CXM, NWL, ARGX, BOX not checked for options tonight (below the top-5 budget cutoff) — check live at the open if they remain live candidates.
+CRM remains the cleanest options-eligible read of the group. NTSK, AOUT, KR, ARGX, NWL, BOX not checked for options this morning (below budget cutoff) — check live at the open if they remain live candidates.
