@@ -1,78 +1,72 @@
-# Next-Day Watchlist — After-hours build 2026-12-04, trued up 8am 2026-12-07 (for today, Monday 2026-12-07)
+# Next-Day Watchlist — After-hours build, 2026-12-07 (for Tuesday 2026-12-08)
 
 > **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain at the open before being treated as an actionable candidate.
 
-## Step 0 — held position defense check (8am true-up)
+## Step 0 — held position defense check
 
-**Zero equity and option positions open on the account.** Confirmed via `get_equity_positions`. Nothing to defend pre-market this morning.
+**Zero equity and option positions open on the account.** MMSI (3 sh, entered $90.17 at the 1pm cycle) was closed out earlier today via its trailed stop — sold 3 @ $90.83, **+0.73%** — before this routine fired. Nothing to defend after hours tonight.
 
-## 8am true-up — overnight/pre-market summary
+## Today's trade recap (context)
 
-Broad tape: SPX/NDX roughly flat vs. Friday's close as of this read (stale index snapshot); **VIX 22.67**, up from Friday's 21.67 — modestly more elevated. Futures mixed/soft: Dow flat-to-up, S&P/Nasdaq futures down ~0.2-0.8% depending on the snapshot, with two separate headwinds cited — markets pricing a high probability (~95% per one source, though this conflicts with last night's "no hike expected" read — treat as unsettled going into Wednesday's FOMC) of a quarter-point Fed move Dec 9, and a fresh Nvidia-specific DOJ-investigation headline weighing on chip-adjacent sentiment this morning. ([finance.yahoo.com](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html), [investing.com](https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738))
+MMSI: real/fresh catalyst (Merit Medical's $750M Boston Scientific embolization-coil acquisition), clean pullback-then-breakout structure, entered $90.17, stop trailed twice intraday ($85.80→$89.00→$91.00) per explicit user instruction, triggered and closed $90.83. Stock printed $92.9999 in post-market trading (~4:08pm ET) after the position was already closed — a continuation that was never in play given the same-day-exit plan, not a miss. **Process changes made today, now live starting tomorrow's cycles:** (1) a new no-relative-volume-gate scan (`5976d913-a34a-44f7-a657-0a759a910700`, Step 4h in the main routine) to catch a real mover before its relvol has accumulated enough to clear the other scans' thresholds — this was the specific gap that caused MMSI to be missed at 11am and only caught after its pullback had already resolved; (2) a standing requirement to name explicitly where a candidate sits in a run-up/pullback/rebound cycle (at the low, mid-rebound, or already back above the prior high) so entry quality is visible every cycle, not just in hindsight.
 
-No fresh AM high-market-cap earnings today (MOMO reported this morning but isn't high-market-cap-flagged; TOL still reports **PM** today as expected — a Tuesday pre-market catalyst, not today's). Pre-market small-cap-tech shortlist scan (Step 3b, scan_id `4ab9bad9...`): **0 results** — nothing qualifies this morning.
+## Overnight macro — minor tomorrow, major later this week
 
-## Market context — today (Friday 2026-12-04)
+Tuesday 2026-12-08 itself is light: FOMC's two-day meeting begins (no decision until Wednesday), Q3 productivity & costs and the October trade report at 8:30am ET, a 10-year note auction at 1pm ET, NFIB small-business survey at 6am ET — none with a strong history of moving the broad tape. **The real catalysts land later this week**: the Fed's rate decision Wednesday 12/9 (2:00pm ET, press conference 2:30pm), and November CPI Thursday 12/10 (8:30am ET). ([fedratecalc.com](https://fedratecalc.com/fomc-meeting-schedule/december-2026/))
 
-A difficult, risk-off session. The November jobs report shocked to the downside (payrolls **-6,000** vs. +90,000 expected, unemployment rate ticked down to 4.0% only because of workforce exits), which pulled forward rate-cut odds and rallied Treasuries — but equities sold off anyway as a separate, dominant catalyst (a weak OpenAI revenue update) deepened an AI-sector selloff that started overnight. **Close: Dow -0.8% (50,760), S&P 500 -1.5% (7,297), Nasdaq Composite -2.4% (24,186). VIX 21.67**, up from ~19.9 this morning — elevated but not panic-level. ([kiplinger.com](https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today), [cnbc.com](https://cnbc.com/2026/12/04/jobs-report-november-2026-.html))
+## Today's after-close earnings reactions
 
-User called a **stand-down on new entries for the rest of today** (tough market, Friday) — honored; this file is research-only regardless and carries forward into Monday's live cycles under normal authorization.
-
-## Step 1 — today's full-day earnings follow-through (continuing last night's AH beats)
-
-S, PD, and CHPT all reported beats AH Wednesday 12/2 and gapped up at Thursday's open; today (Friday) is their first full regular session and the quality of the follow-through diverged sharply:
-
-| Ticker | Today's close vs. Thu close | Intraday pattern | Read |
+| Ticker | EPS actual vs. est | AH reaction (as of ~6pm ET) | Read |
 |---|---|---|---|
-| **S** (SentinelOne) | $26.58 → **$31.89 (+20.0%)** | Opened +10-14%, then **extended higher through the session**, closing near its highs. | **Strongest quality signal on the board.** Q3 beat (EPS $0.11 vs $0.09 est, revenue +22% to $314.7M), raised FY guidance ($1.209B revenue, $0.34 EPS), new $300M buyback. Multiple fresh price-target hikes today: JPMorgan $33 (from $26), Jefferies $35 (from $30), Piper Sandler $30 (from $20). Genuine follow-through against a broad market headwind is the signal that matters most. Caution: already up ~20% in one session — not a chase at Monday's open; want to see a controlled pullback/consolidation, not a gap-and-extend, before treating as actionable. ([investing.com](https://www.investing.com/news/stock-market-news/why-is-sentinelone-stock-surging-today-93CH-5066603), [marketbeat.com](https://www.marketbeat.com/instant-alerts/price-sentinelone-nyse-s-stock-jumps-144-on-earnings-beat-2026-12-04/)) |
-| **PD** (PagerDuty) | $14.69 → **$15.55 (+5.9%)** | Opened strong (+17.8%, ~$17.30 by 10am), then **faded hard all session**, closing well off the highs. | **Distribution pattern — demoted.** Beat on EPS ($0.42 vs $0.36) and raised FY27 revenue guidance, but revenue growth itself was thin (+1.2%), and the day's price action shows the initial pop was sold into, not bought. This matches the morning's live read (base broke down ~11:30am-12:15pm). Not a long candidate for Monday unless a fresh base forms; treat as a cautionary, not bullish, example of this pattern. ([gurufocus.com](https://www.gurufocus.com/news/9240216/pagerduty-pd-stock-is-up-178-today-q3-earnings-beat-estimates), [tickeron.com](https://tickeron.com/blogs/why-is-pagerduty-inc-pd-stock-up-9-46-today-53797/)) |
-| **CHPT** (ChargePoint) | $8.44 → **$9.41 (+11.5%)** | Reports varied widely through the day (one source saw +51.8% near 10am at ~$12.81), then **faded sharply** to close well under half that gain. | **Same distribution pattern as PD, more extreme — demoted.** First-ever positive adjusted EBITDA and a revenue beat are real, but GAAP loss remains ($25.2M), software sales slowed, and analyst sentiment stayed mostly cautious (7 Hold / 3 Sell despite several target hikes). The magnitude of today's fade from intraday highs is a red flag for Monday; do not treat the AH/early pop level as a reference point. ([gurufocus.com](https://www.gurufocus.com/news/9240212/why-is-chargepoint-chpt-stock-soaring-today-q3-beat-first-positive-ebitda), [247wallst.com](https://247wallst.com/investing/2026/12/04/chargepoint-stock-soars-15-after-its-first-ever-positive-adjusted-ebitda/)) |
+| **TOL** (Toll Brothers, large-cap homebuilder) | $4.11 vs. $4.85-4.86 est (miss) | **-9.7% AH** ($145.56 close → $131.44) | **Real/fresh catalyst, bearish.** Revenue beat ($3.55B vs. $3.51B est) but weak FY27 delivery guidance (8,500-9,500 units vs. 10,649 consensus), margin compression (25.3% vs. 27.1% y/y), shrinking backlog. CEO cited slowing buyer demand on rising mortgage rates. No long thesis; no short mechanism on this account. Worth noting as a read-through risk for homebuilders broadly tomorrow. ([gurufocus.com](https://gurufocus.com/news/9243230/toll-brothers-tol-shares-fall-after-q4-miss-and-weak-2027-delivery-guidance)) |
+| ODC, SGU, MOMO, TORO, VIRC | Mixed (ODC actual $0.94 beat; others small/unverified) | Not individually checked | All sub-scale/thinly-known names; not notable for tomorrow's open. |
 
-**Tonight's own AH earnings slate (for tomorrow's would-be reactions):** checked `get_earnings_calendar` for today, 2026-12-04 — only thin/micro-cap/unverified names reported (NTIOF, JFIN, CMCM, GWHTQ, KPTIQ, DRCT, RBNE, ITP, VMAR, MPU, WYHG, TOUR). **No fresh, notable AH catalyst tonight.**
+## Today's movers — overnight follow-through
 
-## Step 2 — Monday 2026-12-07's scheduled earnings
-
-Checked both unfiltered and `filter=high_market_cap`. Unfiltered Monday slate: ODC, SGU, **TOL** (Toll Brothers), PRPH (x2 dup), SGMOQ, CBAT, MOMO. High-market-cap filter returns only **TOL** — reports **PM** (after Monday's close), EPS est. $4.87, not yet reported. **No AM high-market-cap earnings catalyst for Monday's open.** TOL's report is a Tuesday pre-market catalyst, not a Monday one — flag for the after-hours build Monday night, not for Monday's open.
-
-## Step 3 — scheduled macro events, Monday 2026-12-07
-
-Monday itself carries only minor, low-impact data: a 10:00am ET employment trends index, 11:00am NY Fed inflation-expectations survey, a $58B 3-year note auction at 1:00pm, and October consumer credit at 3:00pm — none with a history of moving the broad tape materially. **The week's real catalysts land later**: FOMC rate decision Wednesday 12/9 (2:00pm ET decision, 2:30pm press conference, current fed funds range 3.75-4.00%, no hike expected per most sources despite one outlier framing), and November CPI Thursday 12/10. Monday will most likely trade on carryover sentiment from today's AI-selloff and whether dip-buying shows up, not on its own scheduled data. ([fedratecalc.com](https://fedratecalc.com/fomc-meeting-schedule/), [jorgai.com](https://jorgai.com/blog/stock-market-week-december-7-2026))
-
-## Step 4 — overnight/today's-movers follow-through, other baskets
-
-- **Quantum computing basket** (RGTI, QBTS, ARQQ) — **no bounce; weakened further.** RGTI $12.03 → $10.68 (-11.2%), QBTS $10.64 → $9.51 (-10.6%), ARQQ $26.05 → $23.97 (-8.0%). The broad AI/tech selloff dominated the full session with zero relief. Off the active list for Monday absent a fresh reversal signal at the open.
-- **Optoelectronics/photonics watch — AAOI / COHR** — **confirmed, worsening sector-wide weakness.** AAOI $43.73 → $39.26 (-10.2%), COHR $270.04 → $244.32 (-9.5%). Same Marvell-read-through/sector-wide drag flagged this morning, now confirmed through the full session with no stabilization. AAOI remains excluded from new-entry candidacy regardless per the standing rule. Standing watch only, not actionable.
-- **Crypto basket** — not re-checked in this pass; bitcoin was already pressured this week on the cryptography-security headline; broad risk-off today is a further headwind. No long thesis, no short mechanism on this account.
-
-## 8am true-up — pre-market status of Friday night's candidates
-
-Pre-market prices below vs. Friday's (2026-12-04) official close, as of ~7:52am ET. Thin pre-market prints — re-verify live at the open.
-
-| Ticker | Friday's close | Pre-market now | Status |
+| Ticker | Regular close vs. Thu close | AH now | Read |
 |---|---|---|---|
-| **S** | $31.89 | $32.20-32.40 (**+1.0%**) | **STRENGTHENED (modest)** — holding and slightly extending its Friday gain despite a soft/mixed futures tape. Still the cleanest signal on the board; this is a small extension, not a fresh pop — continues to argue for a patient pullback entry rather than a chase. |
-| **PD** | $15.55 | $15.40-16.99 bid/ask, last $15.61 (**+0.4%**, wide spread) | **UNCHANGED** — flat pre-market, no new information. Still needs a fresh base before reconsidering as a long per Friday's distribution read. |
-| **CHPT** | $9.41 | $9.13-9.27 (**-1.4%**) | **WEAKENED (further)** — confirms Friday's distribution/fade pattern; no pre-market bounce. |
-| **RGTI, QBTS, ARQQ** (quantum basket) | $10.68 / $9.51 / $23.97 | $11.10 / $9.96 / $24.78 (**+4.0% / +4.7% / +3.6%**) | **Tentative bounce** — first relief after three straight down days, but pre-market volume is thin and this could easily be noise. Needs live confirmation at the open before treating as a real reversal; Technology-sector slot remains open (zero current tech positions) if it clears live. |
-| **AAOI, COHR** | $39.25 / $244.30 | $37.10-37.20 / $228.00-228.60 (**-5.3% / -6.5%**) | **WEAKENED (further)** — continuing sector-wide optoelectronics weakness, worse than Friday's close. Standing watch only, not actionable; AAOI excluded regardless. |
+| **MOD** (Modexus/Samsung buyout rumor) | +34.7% | **+34.1% further AH** ($142.59→$191.25) | Still extending hard. **Capped merger-arb** — Bloomberg rumor only, no confirmed deal, ~2x pre-news market cap already priced in. Binary risk, not a scoreable breakout regardless of how clean the chart looks. |
+| **MAT** (Mattel/Zuru-Authentic Brands rumor) | +8.4% | +7.3% further AH ($13.76→$14.76) | Same **capped merger-arb** category as MOD — rumor-stage, no confirmed deal. |
+| **SM** (Energy, $2B BKV asset sale + $1B buyback) | +7.1% | Holding, +7.1% AH ($29.60→$31.70) | **Real/fresh catalyst, clean corporate action** (not a rumor) — asset sale, deleveraging, buyback expansion. Choppy intraday today but held its gain into the close and overnight. Top candidate for a fresh look tomorrow. |
+| **RBLX** (BofA upgrade Buy, PT $48→$80; Morgan Stanley PT→$68) | +6.1% but faded hard intraday to ~+6% off a +12% premarket pop | **+8.0% AH, re-strengthening** ($59.74→$64.53) | Real/fresh catalyst (analyst upgrades on AI game-dev tools thesis). Today's regular session was a pop-and-fade (missed the entry per Step 6), but the AH re-strengthening is a new, better signal — worth a genuinely fresh structure read at tomorrow's open rather than assuming today's fade continues. |
+| **COIN** (analyst upgrade + bounce off Friday's 52-wk low) | +7.4% | +8.4% further AH ($91.32→$98.98) | Real-ish catalyst but mixed quality (Baird cut target to $85 same day) and described as a "countertrend bounce" in a larger downtrend. Re-verify structure live, don't assume the AH strength holds. |
+| **CHTR** (Charter, $2B broadband transformation, UBS conference remarks) | +6.5% | +6.3% further AH ($150.29→$159.80) | Real but soft/qualitative catalyst (management commentary, not a hard number) layered on a weak analyst consensus (avg rating "Reduce," recent Q3 revenue miss, Wolfe $118 target far below current price). Extending further is a point in its favor but the catalyst quality is the weakest of this group. |
+| **S** (SentinelOne, day-4 post-earnings) | +1.8%, pulled back from AM highs | Roughly flat AH ($31.89→$32.06) | Stale/running catalyst (last Wed's earnings), losing momentum. Demoting further. |
+| **PD** (PagerDuty) | +4.9% | AH print shows +8.6% ($15.54→$16.88) but **no fresh news found** corroborating tonight's move — treat as thin/unconfirmed AH liquidity, not a real catalyst, until re-verified live. |
+| **CHPT** | -18.4% | Continuing to crash, -20.7% AH ($9.40→$7.45) | No catalyst found at any point today. Not actionable (no catalyst, no short mechanism). |
+| **RGTI, QBTS** (quantum, OpenAI-rumor-denial bounce) | Choppy/range-bound all day | Modest AH gains (+2-4%) | Thesis never cleanly confirmed structurally; demoted, not re-scoring. |
+| **ARQQ** | -13.2% | -14.5% AH, thesis fully invalidated | Off the list. |
+| **AAOI, COHR** (standing watch) | -9.6% / -2.2% | Still weak AH | AAOI excluded regardless; COHR preferred corridor but no bullish signal. |
 
-## Ranking for today's open (post-true-up)
+## Tomorrow's scheduled earnings (2026-12-08)
 
-1. **S** (SentinelOne) — top watch, **strengthened modestly**, still the cleanest signal: genuine Friday follow-through plus a small pre-market extension against a soft tape, raised guidance, new buyback, three analyst price-target hikes. **Not a chase** — want a controlled pullback/consolidation entry, verified live, not a gap-and-extend.
-2. **PD, CHPT** — remain watch-only. PD flat, CHPT weakened further pre-market; Friday's distribution read stands. Re-verify fresh at the open.
-3. **Quantum basket (RGTI, QBTS, ARQQ)** — demoted but showing an early pre-market bounce; unconfirmed, thin volume. Re-verify live before any Step 6 structure call.
-4. **AAOI/COHR** — standing watch, bearish move continuing to worsen, not actionable; AAOI excluded regardless.
-5. No other names clear this pass — no AM earnings catalyst today, pre-market small-cap-tech scan returned zero results.
+High-market-cap AM reporters (the ones that can move tomorrow's open): **GME** (GameStop, EPS est. $0.20), **AZO** (AutoZone, EPS est. $35.45), **OLLI** (Ollie's Bargain Outlet, EPS est. $0.77 — already showed elevated options volume/IV in today's Step 4g scan, possible pre-positioning). High-cap PM reporters (tomorrow night's reactions, not tomorrow's open): **LULU** (Lululemon, EPS est. $0.98), **SNPS** (Synopsys, EPS est. $3.92). Smaller/thinner names also reporting (SUNB, GIII, ANTA, WLYB, KFY, DBI, WLY, UNFI, BRC, YEXT, CNM, THO, SAIL, ASO, BRZE, CASY, WOOF, VERU, GLOO, YQ, NAVN, MIND, IMC) — not flagged individually, none large/liquid enough to matter for a fresh-open gap play.
 
-## Options note (top candidate only — S)
+## Step 3 — Asian/European overnight session
 
-Per the standing OPTIONS CONSIDERATION rule, only the #1 ranked name is refreshed here. Marks below are still Friday's regular-close (options don't trade pre-market) — **PRELIMINARY**, re-price live once the market opens.
+Not yet checked — those sessions haven't traded as of this 6pm ET build. The ~8am overnight true-up will cover this before the open.
 
-| Ticker | Contract (12/18 exp, 11 DTE) | Mark (Friday close, stale) | OI / Vol | Structural read |
+## Ranking for tomorrow's open (provisional)
+
+1. **SM** — cleanest real catalyst (asset sale + buyback, not a rumor), held gains overnight. Top candidate pending live structure check.
+2. **RBLX** — real analyst-upgrade catalyst, AH re-strengthening after today's pop-and-fade; worth a fresh (not carried-over) structure read at the open.
+3. **COIN** — real-ish catalyst, extending, but mixed quality (analyst target cut same day) and "countertrend bounce" framing — verify live, don't chase the AH strength blindly.
+4. **CHTR** — real but soft catalyst, extending; weakest-quality of the four real candidates.
+5. **MOD, MAT** — capped merger-arb, not scoreable regardless of how clean the chart looks; note only.
+6. **GME, AZO, OLLI** — tomorrow's AM earnings, no thesis yet (haven't reported); re-check once results are out.
+7. **TOL** — bearish, real catalyst, not actionable long; watch for broader homebuilder read-through.
+8. **S, PD, RGTI, QBTS, ARQQ, CHPT, AAOI, COHR** — stale, unconfirmed, invalidated, or excluded; demoted/off the list.
+
+## Options note (PRELIMINARY — Friday's regular-close marks; options don't trade after hours; everything below must be re-priced live once Tuesday's market opens)
+
+Per the standing OPTIONS CONSIDERATION rule, top 3 ranked names refreshed. Nearest liquid expiration: **2026-12-18 (11 DTE)** for all three.
+
+| Ticker | Contract (12/18 exp) | Mark (Friday close, stale) | OI / Vol | Structural read |
 |---|---|---|---|---|
-| **S** | $32C | $1.65 mark ($165/contract), delta 0.52 (ATM) | 408 / 612 | **PASS structurally** — DTE in window (11), listed chain confirmed, OI/volume solid, premium well under the sizing cap. Bullish (call). Will need live re-pricing once the market opens given S's own modest pre-market extension. |
-| *(alt)* **S** | $33C | $1.25 mark ($125/contract), delta 0.43 (slightly OTM) | 361 / 199 | Also structurally passes but thinner liquidity and further OTM than the $32C — $32C remains the primary read. |
+| **SM** | $32.50C | $0.25 mark ($25/contract) | 1,716 / 339 | **PASS structurally** — DTE in window, listed chain, OI solid, premium trivial vs. sizing cap. Bullish (call). Needs full live re-pricing given the stock's own AH move since this mark. |
+| **RBLX** | $65C | $1.03 mark ($103/contract) | 2,900 / 1,413 | **PASS structurally** — same caveats; also appeared nowhere in today's options-flow scan, so OI/volume shown here is the only signal, but it's solid on its own. |
+| **COIN** | $100C | $3.63 mark ($363/contract) | 2,946 / 1,334 | **PASS structurally** — premium still comfortably under the sizing cap. IV likely elevated given COIN's volatility profile; re-check spread quality live before treating as equal-or-better than the stock route. |
 
 ## Status
 
-File trued up for today, Monday 2026-12-07. Top candidate unchanged: **S (SentinelOne)** — modestly strengthened pre-market, still watching for a pullback entry rather than a chase. **PD** flat/unchanged, **CHPT** weakened further — both remain watch-only. Quantum basket (RGTI/QBTS/ARQQ) showing a tentative, unconfirmed pre-market bounce. AAOI/COHR standing watch continues to worsen, not actionable. No new overnight-catalyst names surfaced; pre-market small-cap-tech shortlist is empty.
+File rewritten for Tuesday 2026-12-08. Top candidates: **SM** (cleanest real catalyst), **RBLX** (re-strengthening after today's fade, fresh look warranted), **COIN** (real-ish, mixed quality). **MOD/MAT** remain capped merger-arb, not actionable. **TOL** bearish/not actionable. Tomorrow's AM earnings (GME, AZO, OLLI) have no thesis yet. Nothing here is pre-approved — all re-verified live at the 9:40am opening-bell cycle, now also run through the new Step 4h no-relvol scan and pullback/rebound timing check.
