@@ -1,10 +1,14 @@
-# Next-Day Watchlist — After-hours build, 2026-12-07 (for Tuesday 2026-12-08)
+# Next-Day Watchlist — After-hours build 2026-12-07, trued up 8am 2026-12-08 (for today, Tuesday 2026-12-08)
 
 > **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain at the open before being treated as an actionable candidate.
 
-## Step 0 — held position defense check
+## Step 0 — held position defense check (8am true-up)
 
-**Zero equity and option positions open on the account.** MMSI (3 sh, entered $90.17 at the 1pm cycle) was closed out earlier today via its trailed stop — sold 3 @ $90.83, **+0.73%** — before this routine fired. Nothing to defend after hours tonight.
+**Zero equity and option positions open on the account.** Confirmed fresh this morning via `get_equity_positions`. MMSI (yesterday's trade) closed clean via its trailed stop before last night's build. Nothing to defend pre-market.
+
+## 8am true-up — market tone
+
+VIX 22.14, cooling off from yesterday afternoon's high of ~24.65 — a modestly calmer pre-market tone. SPX/NDX snapshots are stale (Monday-afternoon timestamps, not a live pre-market read) — re-verify live at the open.
 
 ## Today's trade recap (context)
 
@@ -38,35 +42,56 @@ Tuesday 2026-12-08 itself is light: FOMC's two-day meeting begins (no decision u
 | **ARQQ** | -13.2% | -14.5% AH, thesis fully invalidated | Off the list. |
 | **AAOI, COHR** (standing watch) | -9.6% / -2.2% | Still weak AH | AAOI excluded regardless; COHR preferred corridor but no bullish signal. |
 
-## Tomorrow's scheduled earnings (2026-12-08)
+## Today's scheduled earnings (2026-12-08) — now reporting
 
-High-market-cap AM reporters (the ones that can move tomorrow's open): **GME** (GameStop, EPS est. $0.20), **AZO** (AutoZone, EPS est. $35.45), **OLLI** (Ollie's Bargain Outlet, EPS est. $0.77 — already showed elevated options volume/IV in today's Step 4g scan, possible pre-positioning). High-cap PM reporters (tomorrow night's reactions, not tomorrow's open): **LULU** (Lululemon, EPS est. $0.98), **SNPS** (Synopsys, EPS est. $3.92). Smaller/thinner names also reporting (SUNB, GIII, ANTA, WLYB, KFY, DBI, WLY, UNFI, BRC, YEXT, CNM, THO, SAIL, ASO, BRZE, CASY, WOOF, VERU, GLOO, YQ, NAVN, MIND, IMC) — not flagged individually, none large/liquid enough to matter for a fresh-open gap play.
+**AZO** (AutoZone) — beat: $37.51 actual vs. $35.45 est (+5.8%). Pre-market **+2.6%** ($3237.06→$3321.87). **Real/fresh catalyst, bullish**, modest magnitude. Options structurally disqualified regardless of thesis quality: the $3250C (12/18, 11 DTE) marks $94.25 (**$9,425/contract** — massively over the sizing cap) on thin liquidity (OI 37, vol 3). Stock-only if pursued at all; a 2.6% pop on a $3,200+ stock is a small dollar move for the position sizing this account uses.
+
+**OLLI** (Ollie's Bargain Outlet) — beat: $0.80 actual vs. $0.77 est, but pre-market **-7.1%** ($92.53→$85.99). **Real/fresh catalyst, bearish despite the EPS beat** — likely guidance or comp-sales miss (not yet confirmed via news, but the reaction is unambiguous and matches yesterday's elevated options volume/IV in the Step 4g scan, which anticipated a big move). No long thesis; no short mechanism on this account.
+
+**GME** (GameStop) — not yet reported (still "am" timing, pending). Flat pre-market ($25.70→$25.64). No thesis yet — re-check once results are out, likely right around or after the open.
+
+Other AM reporters already out (DBI, KFY, GIII, SUNB, CNM, ANTA, UNFI, BRC — all beats; WLY, THO — misses; WLYB, AURE, DOYU, UROY — thin/unverified) — all sub-scale or not liquid enough to matter for a fresh-open gap play.
+
+PM reporters tonight (not today's open): **LULU** (Lululemon, EPS est. $0.98), **SNPS** (Synopsys, EPS est. $3.92) — watch for tomorrow's after-hours build.
 
 ## Step 3 — Asian/European overnight session
 
-Not yet checked — those sessions haven't traded as of this 6pm ET build. The ~8am overnight true-up will cover this before the open.
+No major US-listed-ADR or overseas-exchange catalyst found overnight on any watchlist name. Nothing flagged.
 
-## Ranking for tomorrow's open (provisional)
+## Pre-market status of last night's candidates
 
-1. **SM** — cleanest real catalyst (asset sale + buyback, not a rumor), held gains overnight. Top candidate pending live structure check.
-2. **RBLX** — real analyst-upgrade catalyst, AH re-strengthening after today's pop-and-fade; worth a fresh (not carried-over) structure read at the open.
-3. **COIN** — real-ish catalyst, extending, but mixed quality (analyst target cut same day) and "countertrend bounce" framing — verify live, don't chase the AH strength blindly.
-4. **CHTR** — real but soft catalyst, extending; weakest-quality of the four real candidates.
-5. **MOD, MAT** — capped merger-arb, not scoreable regardless of how clean the chart looks; note only.
-6. **GME, AZO, OLLI** — tomorrow's AM earnings, no thesis yet (haven't reported); re-check once results are out.
-7. **TOL** — bearish, real catalyst, not actionable long; watch for broader homebuilder read-through.
-8. **S, PD, RGTI, QBTS, ARQQ, CHPT, AAOI, COHR** — stale, unconfirmed, invalidated, or excluded; demoted/off the list.
+Pre-market prices vs. Monday's (2026-12-07) official close, as of ~7:52am ET. Thin pre-market prints — re-verify live at the open.
 
-## Options note (PRELIMINARY — Friday's regular-close marks; options don't trade after hours; everything below must be re-priced live once Tuesday's market opens)
+| Ticker | Monday close | Pre-market now | Status |
+|---|---|---|---|
+| **SM** | $31.74 | $32.68 (**+3.0%**) | **STRENGTHENED (modest)** — still extending on the real asset-sale/buyback catalyst. Stays #1. |
+| **MOD** | $189.06 | $197.75 (**+4.6%**) | **STRENGTHENED further** — Samsung rumor still running. Still capped merger-arb, not actionable regardless. |
+| **AAOI, COHR** | $35.45 / $238.95 | $36.70 / $245.16 (**+3.5% / +2.6%**) | Both bouncing modestly pre-market, no confirmed bullish catalyst behind it — standing watch only. AAOI excluded regardless. |
+| **TOL** | $144.64 | $135.74 (**-6.2%**) | **WEAKENED further** — confirms yesterday's bearish earnings-miss/guidance read. Not actionable long. |
+| **RBLX, COIN, CHTR, MAT** | — | Roughly flat (-0.6% to +0.5%) | **UNCHANGED** — holding yesterday's AH levels, no new overnight development. |
 
-Per the standing OPTIONS CONSIDERATION rule, top 3 ranked names refreshed. Nearest liquid expiration: **2026-12-18 (11 DTE)** for all three.
+## Ranking for today's open (post-true-up)
 
-| Ticker | Contract (12/18 exp) | Mark (Friday close, stale) | OI / Vol | Structural read |
+1. **SM** — cleanest real catalyst (asset sale + buyback, not a rumor), strengthened modestly pre-market. Top candidate pending live structure check.
+2. **OLLI** — real/fresh catalyst (beat-but-guided-down), but bearish — not actionable long, note only.
+3. **AZO** — real/fresh catalyst (clean beat), bullish but modest magnitude; options structurally disqualified (premium ~31x the sizing cap), stock-only if pursued.
+4. **RBLX** — real analyst-upgrade catalyst, unchanged overnight; still worth a fresh (not carried-over) structure read at the open given yesterday's pop-and-fade.
+5. **COIN** — real-ish catalyst, unchanged overnight, mixed quality — verify live.
+6. **CHTR** — real but soft catalyst, unchanged overnight; weakest-quality of the real candidates.
+7. **MOD, MAT** — capped merger-arb, strengthening further but still not scoreable; note only.
+8. **GME** — reports today, no thesis yet; re-check once results are out.
+9. **TOL** — bearish, confirmed weaker overnight, not actionable long.
+10. **S, PD, RGTI, QBTS, ARQQ, CHPT, AAOI, COHR** — stale, unconfirmed, invalidated, or excluded; demoted/off the list.
+
+## Options note (top candidate — SM; marks still last night's, re-price live once the market opens)
+
+| Ticker | Contract (12/18 exp, 11 DTE) | Mark (stale) | OI / Vol | Structural read |
 |---|---|---|---|---|
-| **SM** | $32.50C | $0.25 mark ($25/contract) | 1,716 / 339 | **PASS structurally** — DTE in window, listed chain, OI solid, premium trivial vs. sizing cap. Bullish (call). Needs full live re-pricing given the stock's own AH move since this mark. |
-| **RBLX** | $65C | $1.03 mark ($103/contract) | 2,900 / 1,413 | **PASS structurally** — same caveats; also appeared nowhere in today's options-flow scan, so OI/volume shown here is the only signal, but it's solid on its own. |
-| **COIN** | $100C | $3.63 mark ($363/contract) | 2,946 / 1,334 | **PASS structurally** — premium still comfortably under the sizing cap. IV likely elevated given COIN's volatility profile; re-check spread quality live before treating as equal-or-better than the stock route. |
+| **SM** | $32.50C | $0.25 mark ($25/contract) | 1,716 / 339 | **PASS structurally** — DTE in window, listed chain, OI solid, premium trivial vs. sizing cap. Needs full live re-pricing given the stock's own pre-market move. |
+| **AZO** | $3250C | $94.25 mark (**$9,425/contract**) | 37 / 3 | **FAIL** — premium ~31x the sizing cap, thin OI/volume. Stock-only route if pursued at all. |
+
+RBLX/COIN options reads from last night (both structural PASS, $103/contract and $363/contract respectively) carry forward unchanged — options don't trade pre-market, nothing new to add.
 
 ## Status
 
-File rewritten for Tuesday 2026-12-08. Top candidates: **SM** (cleanest real catalyst), **RBLX** (re-strengthening after today's fade, fresh look warranted), **COIN** (real-ish, mixed quality). **MOD/MAT** remain capped merger-arb, not actionable. **TOL** bearish/not actionable. Tomorrow's AM earnings (GME, AZO, OLLI) have no thesis yet. Nothing here is pre-approved — all re-verified live at the 9:40am opening-bell cycle, now also run through the new Step 4h no-relvol scan and pullback/rebound timing check.
+File trued up for today, Tuesday 2026-12-08. Top candidate unchanged: **SM**, strengthened modestly. New overnight-catalyst names: **OLLI** (bearish beat-and-guide-down, not actionable) and **AZO** (bullish beat, modest magnitude, options disqualified on price/premium). **MOD/MAT** continue extending but remain capped merger-arb. **TOL** confirmed weaker. **GME** reports today, no thesis yet. Nothing here is pre-approved — all re-verified live at the 9:40am opening-bell cycle.
