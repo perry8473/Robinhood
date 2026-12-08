@@ -6,6 +6,10 @@
 
 **Zero equity and option positions open on the account.** Confirmed fresh this morning via `get_equity_positions`. MMSI (yesterday's trade) closed clean via its trailed stop before last night's build. Nothing to defend pre-market.
 
+## 9:40am opening-bell cycle — trade executed
+
+**SM entered.** 9:38am narrow check found SM +1.75% (constructive, orderly); by 9:43-9:44am it had accelerated to +2.3% on real volume, tight spread ($32.46/$32.53), 10 minutes into the session, mid-rebound off a shallow dip to the $31.99 open-area low (not chasing a prior high). Real/fresh catalyst (confirmed overnight: $2B BKV asset sale + $1B buyback expansion) held into the open. Bought **65 shares @ $32.55** (filled, $2,115.75). Protective stop placed: **stop_market sell, 65sh, trigger $31.60 GTC** (~2.9% below entry, just under this morning's intraday low). Full Step 4 sweep at 9:40am (general/small-mid/mid/large-cap scans) returned zero on all relvol-gated tiers — expected this early in the session (relvol structurally lags at 9:40am); the new no-relvol Step 4h scan returned only CHTR/CMCSA/SAIL/ABTC, none actionable (CHTR/CMCSA excluded-sector or weak catalyst, SAIL/ABTC no verified catalyst). MMSI checked per explicit request: -0.6% at 9:44am, flat/no fresh catalyst, not scored. COHR checked per explicit request: -2.1% at 9:44am, failed-gap, no fresh catalyst, not scored.
+
 ## 8am true-up — market tone
 
 VIX 22.14, cooling off from yesterday afternoon's high of ~24.65 — a modestly calmer pre-market tone. SPX/NDX snapshots are stale (Monday-afternoon timestamps, not a live pre-market read) — re-verify live at the open.
@@ -94,4 +98,4 @@ RBLX/COIN options reads from last night (both structural PASS, $103/contract and
 
 ## Status
 
-File trued up for today, Tuesday 2026-12-08. Top candidate unchanged: **SM**, strengthened modestly. New overnight-catalyst names: **OLLI** (bearish beat-and-guide-down, not actionable) and **AZO** (bullish beat, modest magnitude, options disqualified on price/premium). **MOD/MAT** continue extending but remain capped merger-arb. **TOL** confirmed weaker. **GME** reports today, no thesis yet. Nothing here is pre-approved — all re-verified live at the 9:40am opening-bell cycle.
+**Position open: SM, 65sh @ $32.55, stop $31.60 GTC (entered 9:40am cycle, 2026-12-08).** Remaining candidates for later cycles: **OLLI** (bearish beat-and-guide-down, not actionable), **AZO** (bullish beat, modest magnitude, options disqualified on price/premium), **RBLX/COIN/CHTR** (re-verify structure live if SM's position frees up capacity), **MOD/MAT** (capped merger-arb, not actionable), **TOL** (bearish, not actionable), **GME** (reports today, no thesis yet). Nothing below SM is pre-approved — re-verify live at each subsequent cycle (11am/1pm/3pm).
