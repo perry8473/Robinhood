@@ -1,90 +1,72 @@
-# Next-Day Watchlist — After-hours build 2026-12-08, trued up 8am 2026-12-09 (for today, Wednesday 2026-12-09)
+# Next-Day Watchlist — After-hours build 2026-12-09 (for tomorrow, Thursday 2026-12-10)
 
-> **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action before being treated as an actionable candidate.
+> **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain (options currently suspended through 2026-12-31 anyway) before being treated as an actionable candidate.
 
-## Step 0 — held position defense check (8am true-up)
+## Today's recap (2026-12-09)
 
-**Zero equity and option positions open on the account.** Confirmed fresh this morning via `get_equity_positions`. Nothing to defend pre-market.
+5-name entry at 9:49am (SNPS, MU, AVAV, IONQ, COHR, all stock-only/approval-gated under the standing sector-focus override) was closed out entirely by midday, ahead of the 2pm FOMC decision, per explicit user plan to go flat into the announcement:
+- SNPS — manual exit, gain
+- MU — manual exit, gain
+- IONQ — stopped at $32, small gain/scratch
+- AVAV — stopped at $135.43, +3.1%
+- COHR — stopped at $239.53, +2.2%
 
-## Mid-morning update — funds transfer, reduced account size (2026-12-09)
+**4 wins, 1 scratch, zero losses.** Account flat through the FOMC decision and press conference — the market's broad-index reaction was muted (SPX/NDX drifted mildly lower all day, VIX ticked up slightly), but AVAV/SNPS/MU all **continued extending hard** post-FOMC, confirming these were genuine earnings-catalyst moves decoupled from the Fed decision, not something riding the day's macro tone.
 
-Per explicit user instruction: a transfer out of the account landed, bringing total value from ~$2,972 to **$2,000.72**. Confirmed via `get_portfolio`. User's words: "we'll keep adapting and improving thru Dec with a reduced total... so deals will be limited to 10-15% of the reduced total. and need approval." No rule change needed — the existing STOCK TRADES sizing formula (10% normal / 15% exceptional of current balance) already recalculates dynamically, now yielding **~$200 normal / ~$300 exceptional** per position. Approval-gated execution (standing override) continues unchanged. Also per explicit user instruction this session: before 2pm ET today's FOMC decision, stay cautious but not closed to a genuinely clean entry — size and stop a bit more conservatively than usual if one goes through pre-decision, given the added event risk. Watching with particular interest today: **SNPS, AVAV, PLAB, COHR, MPLX, RGEN, IONQ.**
+## Step 0 — held position defense check (6pm run)
 
-## 9:49am — five-name entry, explicit user instruction
+**Zero equity and option positions open.** Confirmed via `get_equity_positions`. Nothing to defend after-hours.
 
-Per explicit user instruction ("lets take $100-$150 position in SNPS, AVAV, IONQ, MU and COHR... stops should be -5% for today"), entered all five at ~9:49am ET:
+## Step 1 — today's after-close (pm) earnings reactions
 
-| Ticker | Qty | Fill | Cost | Stop | Note |
-|---|---|---|---|---|---|
-| SNPS | 0.284236 | $439.775 | $125.00 | **None possible** (fractional — Robinhood requires whole shares for stop orders) | Manual monitoring every 30 min |
-| MU | 0.176740 | $707.250 | $125.00 | **None possible** (fractional) | Manual monitoring every 30 min |
-| AVAV | 1 | $131.380 | $131.38 | $124.81 (-5%), resting GTC | — |
-| IONQ | 4 | $31.6981 | $126.79 | $30.11 (-5%), resting GTC | — |
-| COHR | 1 | $234.330 | $234.33 | $222.61 (-5%), resting GTC | User overrode $100-150 cap to get a whole share + real stop |
+| Ticker | Result | AH reaction | Read |
+|---|---|---|---|
+| **AVGO** (Broadcom, Tech/semis mega-cap) | Beat: $3.91 actual vs $3.75 est | $312.04→$330.01, **+5.8%** | Clean beat-driven pop. **In-bucket (semis).** Top overnight candidate. |
+| **ADBE** | Beat: $6.38 vs $6.09 est | $220.58→$195.18, **-11.5%** | Real bearish reaction despite the beat — magnitude points to weak guidance. Outside sector focus, not scored regardless. |
+| **MTN** | Miss: -$5.83 vs -$5.54 est | $137.63→$137.31, -0.2% | Non-event, expected seasonal loss. Outside focus anyway. |
 
-**Total deployed: $742.50** of ~$2,000.72. SNPS/MU have NO automatic stop (fractional-share constraint) — protected only by the 30-minute manual check cadence below, not a resting order. Monitoring schedule set via `send_later`: 10:00am, 10:30am, 11:30am, 12:00pm, 12:30pm, 1:30pm, then a dedicated **1:45pm pre-FOMC stop-tightening check** (tighten AVAV/IONQ/COHR stops, decide whether to trim/close SNPS/MU given they carry zero protection into the 2pm decision). The 11am/1pm main cycles also cover position management in their normal flow. Plan per user: "we will see how market trends at 11 and 1. then tighten up before fed announcement since expecting reaction up or down at 2."
+## Step 2 — tomorrow's (2026-12-10) scheduled earnings
 
-## 8am true-up — market tone
+**AM (before open):** Nothing in this period's three focus buckets (Tech-semis/optoelectronics/fusion/quantum/cyber/space, Pharma/biopharm/health, Energy+defense) reports before tomorrow's open. CIEN (networking/optical) reports AM — tangential to photonics but not core; worth a glance. UEC (uranium) reports AM — Energy-adjacent, one-line note only. Everything else AM (BIRK, HOFT, LIVE, LOVE, RENT, DLTH, COE, IMPP, LITB, LEE, VRA, FRGT) is outside focus.
 
-VIX 22.26 (from 21.68 at yesterday's 3pm close) — modestly elevated, consistent with pre-FOMC caution. **Today is the Fed's rate decision — 2:00pm ET, press conference 2:30pm ET.** Expect elevated volatility across the board from midday on, independent of any individual candidate's own catalyst.
+**PM (after tomorrow's close):** RH, COST, NX, SFIX, MITK, CMTL, LAKE — outside focus. **PL** (Launcher/space systems) reports pm tomorrow — **in-bucket (space), watch this.**
 
-## Standing watch — optoelectronic sector (AAOI/COHR)
+## Step 3 — scheduled events
 
-**AAOI**: $34.92 pre-market vs. $35.225 close (-0.9%) — holding its recent range, no notable move. Excluded from new-entry scoring regardless (standing user preference, dilution/contrarian history).
-**COHR**: $224.98 pre-market vs. $230.50 close (-2.4%) — continuing to fade, same weak pattern as the last several days. No fresh catalyst found. Not actionable.
+**FOMC outcome: still unconfirmed.** WebSearch returned only the December 2025 meeting (25bps cut to 3.50-3.75%, 3 dissents) and earlier 2026 meetings — nothing indexed yet for today's actual decision. **Flag for the 8am true-up to re-check** — this matters for reading tomorrow's market tone correctly. No other major scheduled macro events found for tomorrow (no CPI/PPI/jobs data flagged).
 
-## STANDING OVERRIDE — sector focus + stock-only + approval-gated (2026-12-08 through 2026-12-31)
+## Step 4 — overnight follow-through on today's movers
 
-Still in effect. Scoring/execution limited to three buckets this month: **(1) Tech** — semis, optoelectronics/photonics, fusion, quantum computing, cybersecurity, space systems + tangential markets; **(2) Pharma/biopharm/health**; **(3) Energy + defense** (defense/aerospace names typically tag as Industrials under Morningstar). Full sweep still runs for completeness; out-of-bucket names are noted but not scored. **Stock only — no options.** **No autonomous new-entry execution — every qualifying candidate is presented for approval.** A clean, steady structural climb with NO confirmed catalyst (the RGEN case, 2026-12-08) is now actively surfaced too, not just tolerated — labeled "STRUCTURAL MOMENTUM, NO CONFIRMED CATALYST" with a tighter-than-normal suggested stop. Existing-position stop management remains autonomous. Reverts automatically the first trading day of January 2027 (Mon 1/4) unless extended. Full detail in the main "Robinhood market scan (market hours)" trigger's stored prompt.
+| Ticker | Regular close → AH | Total move | Read |
+|---|---|---|---|
+| **AVAV** | $139.99 → $139.35 | ~+33% | Holding, no fade. Already very extended — don't chase a fresh entry here. |
+| **SNPS** | $457.32 → $456.51 | ~+8.9% | Holding steady. |
+| **MU** | $739.10 → $742.00 | ~+11.1%, still climbing | **Extending further in AH** — strongest continuation of the three former holdings. |
+| **KRMN** (Karman Holdings, defense/aerospace) | $34.06 → $34.50 | ~+11.5%+ | Extending further. **Still genuinely no catalyst found** — checked earnings calendar (not on it) and WebSearch (only a stale Nov 6 beat surfaced). Structural-momentum, no-catalyst track; already very extended (multi-hour move) — "missed, not chasing" territory for a fresh entry, but worth a clean look at the open for continuation structure. |
+| **SIF** (SIFCO, aerospace/defense) | $20.455 → $20.60 | ~+20.3%+ | **CORRECTION to today's cycles:** SIF reported Q4 FY2026 earnings THIS MORNING (confirmed via `get_earnings_calendar`, am timing, verified=true, eps.actual=$1.43) — net sales $30.2M (+32% YoY), swung to $8.9M net income from a prior-year loss. **This is a real, fresh, confirmed catalyst** — today's repeated "no catalyst found" reads on SIF were wrong; news search hadn't indexed the filing, but the earnings calendar had it all along. Process note: check `get_earnings_calendar` before concluding "no catalyst" on any in-bucket mover. **No listed options chain exists for SIF** (disqualifier for any options angle, moot while options are suspended anyway). Given the confirmed catalyst, this is now a legitimately stronger candidate than its earlier "no-catalyst, don't chase" read suggested — but it's also +20%+ into a multi-hour move, so the same don't-chase caution on timing still applies; look for a fresh basing structure at tomorrow's open rather than treating this as a clean breakout.
+| **SMCI** | $23.87 → $24.24 | ~+8.5%+ | Extending, was reading as topped-out at 3pm — reassess fresh at the open. |
+| **IONQ** | $32.225 → $32.47 | ~+4.6% | Modest extension — no longer flat, weakest of the group but waking up. |
+| **COHR** | $240.78 → $248.00 | ~+2.9% jump in AH alone, ~+7.6% total | **Unexplained AH strength** — no fresh Dec 9 news found via WebSearch. Flag explicitly for the 8am true-up to chase down before treating as actionable. |
 
-## Step 0 — held position defense check
+## Step 5 — options preliminary (chain existence only — not live quotes, options suspended through 2026-12-31)
 
-**Zero equity and option positions open on the account.** Confirmed via `get_equity_positions`/`get_equity_orders`. SM (today's trade) was entered and exited same-cycle this morning (sizing error, corrected). Nothing to defend after-hours.
+| Ticker | Chain status |
+|---|---|
+| AVAV | Exists — Dec 18/24/31 expirations, 9-22 DTE. Pass (structurally, if options resume). |
+| MU | Exists — dense ladder, Dec 18 (9 DTE) through Jan 15 (37 DTE). Pass. |
+| KRMN | Exists — only Dec 18 (9 DTE) in the 7-30 window, next is Jan 15. Thin, pass with caveat. |
+| SIF | **No listed chain.** Disqualified for any options angle regardless of catalyst strength. |
+| SNPS, COHR | Not checked this pass — reassess if these firm up as fresh candidates. |
 
-## Overnight macro — tomorrow is the big one
+## Ranking for tomorrow's open (preliminary — re-verify live)
 
-**Wednesday 12/9 is the main event this week: the Fed's rate decision at 2:00pm ET, press conference 2:30pm.** Thursday 12/10 brings November CPI at 8:30am ET. Both carry real move-the-tape risk — size and stop discipline should account for added volatility around 2pm ET tomorrow regardless of any individual candidate's own catalyst.
-
-## Yesterday's after-close earnings reactions — true-up
-
-| Ticker | EPS actual vs. est | Last night's AH | Pre-market now (~7:52am ET) | Status / Read |
-|---|---|---|---|---|
-| **SNPS** (Synopsys — Tech/semis: EDA chip-design software) | $4.42 vs. $3.92 est (beat) | +11.1% AH ($444.35) | **$437.10, +4.1% vs. yesterday's $419.81 close** | **STRENGTHENED/HOLDING.** Pulled back modestly from the initial AH spike but stabilizing and still well bid pre-market (bid/ask $438.00/$439.90, tight and consistent). Real/fresh catalyst, confirmed via earnings calendar (report.verified=true, eps.actual populated). Still no independent news article found with the specific numbers — re-check once the market's been open a bit. **Top candidate for today.** |
-| **AVAV** (AeroVironment — Energy+Defense: UAS/drone systems) | $0.89 vs. $0.43 est (beat, >2x) | +21.2% AH ($120.70) | **$118.91, +13.6% vs. yesterday's $104.64 close** | **STRENGTHENED/HOLDING.** Same pattern as SNPS — pulled back slightly from the AH peak but still holding most of the gain, bid/ask $118.79/$119.80 tight and consistent. Real/fresh catalyst, earnings-calendar confirmed. **Second candidate for today.** |
-| **LULU** (outside sector focus) | Beat | -7.7% AH | Not re-checked | Outside this month's focus — not scored regardless. |
-
-## Today's scheduled earnings (2026-12-09) — now reporting / pending
-
-**PLAB** (Photon Dynamics — Tech/semis test equipment) — beat: $0.55 actual vs. $0.48 est, but pre-market **-15.4%** ($25.30 close → $21.40-21.59). **Real/fresh catalyst, bearish despite the beat** — likely guidance/outlook concern (not yet confirmed via independent news, but the reaction is large and unambiguous). In this month's Tech/semis bucket by sector, but no long thesis and no short mechanism on this account. Not actionable.
-
-**JILL, CPB, CHWY, CGNT** — all beat, all outside this month's three focus buckets (apparel, consumer staples, pet retail, misc small-cap). Not scored regardless.
-
-**AVGO** (Broadcom — Tech/semis, mega-cap) — reports **after today's close** (pm timing), estimate $3.75. Not yet reported — the single biggest in-bucket catalyst risk/opportunity this week. Will cover in tonight's 6pm build.
-
-**ADBE** also reports pm today — outside sector focus, not scored regardless.
-
-Everything else on today's calendar (CULP, MEI, SPWH, PPIH, SKIL, ASYS, DLHC, DAKT, DVLT, FEIM, MTN, OXM, JACK, KEQU, ALOT, REVG, and unverified/thin names) — sub-scale or outside this period's three buckets.
-
-## Step 3 — Asian/European overnight session
-
-No major US-listed-ADR or overseas-exchange catalyst found overnight on SNPS, AVAV, AAOI, or COHR specifically, or on any other watchlist name. Nothing flagged.
-
-## Step 3b — pre-market small-cap-tech shortlist
-
-Technology sector scan (scan_id `4ab9bad9...`) returned **zero matches** this morning. Nothing to add.
-
-## Ranking for today's open (post-true-up)
-
-1. **SNPS** — real/fresh confirmed earnings beat, holding ~+4.1% pre-market after fading modestly off last night's AH spike. Squarely in this month's Tech/semis bucket. Needs live Step 6 structure check at the open (where it sits vs. 90-day/1-year high — an already-large AH pop plus further gains raises re-chase risk) before being treated as a fresh entry.
-2. **AVAV** — real/fresh confirmed earnings beat (>2x), holding ~+13.6% pre-market. Squarely in this month's Energy+defense bucket. Same caveats as SNPS — verify structure and 90-day/1-year high context live; a move this size needs a genuinely clean entry, not a cold chase.
-3. **PLAB** — real/fresh catalyst but bearish (beat-but-sold-off, -15.4% pre-market); in-bucket by sector but no actionable long or short thesis. Note only.
-4. **AAOI, COHR** — standing watch, no bullish signal (AAOI flat, COHR continuing to fade). AAOI excluded regardless.
-5. Everything else (LULU, JILL, CPB, CHWY, CGNT, ADBE, AVGO-pending) — outside this period's focus or not yet reported.
-
-## Options note
-
-**N/A — options suspended under the standing override below.** Will resume automatically once the override lifts (2027-01-04).
+1. **AVGO** — fresh, confirmed, large beat; in-bucket (semis mega-cap). Best-credentialed new name, but check Step 6 structure live (big AH pop risks a gap-and-fade open).
+2. **MU** — already-held name still extending in AH with no catalyst fatigue; continuation candidate, but very extended off its base — don't chase cold, wait for a clean pullback/basing structure at the open.
+3. **SIF** — now a confirmed-catalyst name (correction from earlier "no catalyst" reads), but no options chain and already +20%+ into the move. Watch for a fresh basing structure rather than treating as a breakout.
+4. **COHR** — unexplained AH strength, needs the 8am true-up to find (or rule out) a catalyst before it's actionable.
+5. **KRMN, SMCI, IONQ, AVAV, SNPS** — standing watch, mostly "missed, not chasing" territory given how extended each already is; reassess live at the open for any fresh structure.
+6. **PL** — space systems, in-bucket, reports pm tomorrow — not a candidate until after that prints.
 
 ## Status
 
-Flat, 100% cash (~$2,972) heading into today. SNPS and AVAV remain the two standout in-bucket candidates, both holding most of their after-hours gains into the pre-market. **Today is the FOMC rate decision (2:00pm ET, press conference 2:30pm)** — expect elevated volatility from midday on, independent of any individual name's catalyst; size and stop discipline should account for that. Nothing here is pre-approved — all re-verified live at the 9:40am opening-bell cycle.
+Flat, 100% cash (~$2,015.55) heading into tomorrow. Today's FOMC reaction was a non-event for the broad market; the real action was entirely in individual earnings-catalyst names. Nothing here is pre-approved — all re-verified live at tomorrow's 9:40am opening-bell cycle, with the FOMC-outcome gap and COHR's unexplained AH strength as the two specific items for the 8am true-up to resolve first.
