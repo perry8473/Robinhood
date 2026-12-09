@@ -10,6 +10,20 @@
 
 Per explicit user instruction: a transfer out of the account landed, bringing total value from ~$2,972 to **$2,000.72**. Confirmed via `get_portfolio`. User's words: "we'll keep adapting and improving thru Dec with a reduced total... so deals will be limited to 10-15% of the reduced total. and need approval." No rule change needed — the existing STOCK TRADES sizing formula (10% normal / 15% exceptional of current balance) already recalculates dynamically, now yielding **~$200 normal / ~$300 exceptional** per position. Approval-gated execution (standing override) continues unchanged. Also per explicit user instruction this session: before 2pm ET today's FOMC decision, stay cautious but not closed to a genuinely clean entry — size and stop a bit more conservatively than usual if one goes through pre-decision, given the added event risk. Watching with particular interest today: **SNPS, AVAV, PLAB, COHR, MPLX, RGEN, IONQ.**
 
+## 9:49am — five-name entry, explicit user instruction
+
+Per explicit user instruction ("lets take $100-$150 position in SNPS, AVAV, IONQ, MU and COHR... stops should be -5% for today"), entered all five at ~9:49am ET:
+
+| Ticker | Qty | Fill | Cost | Stop | Note |
+|---|---|---|---|---|---|
+| SNPS | 0.284236 | $439.775 | $125.00 | **None possible** (fractional — Robinhood requires whole shares for stop orders) | Manual monitoring every 30 min |
+| MU | 0.176740 | $707.250 | $125.00 | **None possible** (fractional) | Manual monitoring every 30 min |
+| AVAV | 1 | $131.380 | $131.38 | $124.81 (-5%), resting GTC | — |
+| IONQ | 4 | $31.6981 | $126.79 | $30.11 (-5%), resting GTC | — |
+| COHR | 1 | $234.330 | $234.33 | $222.61 (-5%), resting GTC | User overrode $100-150 cap to get a whole share + real stop |
+
+**Total deployed: $742.50** of ~$2,000.72. SNPS/MU have NO automatic stop (fractional-share constraint) — protected only by the 30-minute manual check cadence below, not a resting order. Monitoring schedule set via `send_later`: 10:00am, 10:30am, 11:30am, 12:00pm, 12:30pm, 1:30pm, then a dedicated **1:45pm pre-FOMC stop-tightening check** (tighten AVAV/IONQ/COHR stops, decide whether to trim/close SNPS/MU given they carry zero protection into the 2pm decision). The 11am/1pm main cycles also cover position management in their normal flow. Plan per user: "we will see how market trends at 11 and 1. then tighten up before fed announcement since expecting reaction up or down at 2."
+
 ## 8am true-up — market tone
 
 VIX 22.26 (from 21.68 at yesterday's 3pm close) — modestly elevated, consistent with pre-FOMC caution. **Today is the Fed's rate decision — 2:00pm ET, press conference 2:30pm ET.** Expect elevated volatility across the board from midday on, independent of any individual candidate's own catalyst.
