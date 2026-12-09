@@ -6,6 +6,10 @@
 
 **Zero equity and option positions open on the account.** Confirmed fresh this morning via `get_equity_positions`. Nothing to defend pre-market.
 
+## Mid-morning update — funds transfer, reduced account size (2026-12-09)
+
+Per explicit user instruction: a transfer out of the account landed, bringing total value from ~$2,972 to **$2,000.72**. Confirmed via `get_portfolio`. User's words: "we'll keep adapting and improving thru Dec with a reduced total... so deals will be limited to 10-15% of the reduced total. and need approval." No rule change needed — the existing STOCK TRADES sizing formula (10% normal / 15% exceptional of current balance) already recalculates dynamically, now yielding **~$200 normal / ~$300 exceptional** per position. Approval-gated execution (standing override) continues unchanged. Also per explicit user instruction this session: before 2pm ET today's FOMC decision, stay cautious but not closed to a genuinely clean entry — size and stop a bit more conservatively than usual if one goes through pre-decision, given the added event risk. Watching with particular interest today: **SNPS, AVAV, PLAB, COHR, MPLX, RGEN, IONQ.**
+
 ## 8am true-up — market tone
 
 VIX 22.26 (from 21.68 at yesterday's 3pm close) — modestly elevated, consistent with pre-FOMC caution. **Today is the Fed's rate decision — 2:00pm ET, press conference 2:30pm ET.** Expect elevated volatility across the board from midday on, independent of any individual candidate's own catalyst.
