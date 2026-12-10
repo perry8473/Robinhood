@@ -1,6 +1,34 @@
-# Next-Day Watchlist — After-hours build 2026-12-09 (for tomorrow, Thursday 2026-12-10)
+# Next-Day Watchlist — After-hours build 2026-12-09, trued up 8am 2026-12-10 (for today, Thursday 2026-12-10)
 
 > **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain (options currently suspended through 2026-12-31 anyway) before being treated as an actionable candidate.
+
+## Step 0 — held position defense check (8am true-up)
+
+**Zero equity and option positions open.** Confirmed via `get_equity_positions`. Nothing to defend pre-market.
+
+## Standing watch — optoelectronics (AAOI, COHR)
+
+- **AAOI**: pre-market $36.01 vs. yesterday's close $37.02, **-2.7%**. No fresh catalyst found. Fading, not holding its recent range. (AAOI remains excluded from new-entry scoring regardless — standing user preference, 2026-12-01.)
+- **COHR**: pre-market $236.03 vs. close $240.76, **-2.0%**. See the INVALIDATED note below — last night's unexplained AH spike to $248 has fully round-tripped and then some.
+
+## 8am true-up — what changed overnight
+
+Broad indices actually **firmed into yesterday's close** (SPX 7214→7258, NDX 26636→26852 intraday-to-close) — VIX flat at ~21.3. But the extended individual names from yesterday are mostly **fading in quiet pre-market trading** this morning — ordinary profit-taking on very extended moves, not a risk-off signal. FOMC outcome from Dec 9 is still unconfirmed via search after three attempts (index just hasn't caught up) — reading tone from price action instead, which says "digested fine, no panic."
+
+| Ticker | Status | Evidence |
+|---|---|---|
+| **AVGO** | **STRENGTHENED/HOLDING** | Pre-market $322.75 vs $316.37 close, **+2.0% further** — holding most of yesterday's AH pop. Still the best-credentialed name today. |
+| **MU** | WEAKENED | Pre-market $724.54 vs $739.08 close, **-2.0%** — reverses the AH extension noted last night. Cooling, not extending. |
+| **SIF** | WEAKENED (liquidity) | Pre-market quote unusable — bid $14.18/ask $23.88, a huge stale spread. Real catalyst still confirmed (yesterday's correction stands), but don't trust any pre-market price here; wait for regular volume. |
+| **COHR** | **INVALIDATED** | Pre-market $236.03 vs $240.76 close — yesterday's "unexplained AH strength" (spike to $248) fully round-tripped below the prior close. No catalyst ever surfaced. Dropping from top candidates. |
+| **KRMN** | WEAKENED | Roughly flat ($34.00 vs $34.08) — stalled overnight on top of zero catalyst found. Demoted further. |
+| **SMCI** | WEAKENED (minor) | -1.7% pre-market. |
+| **IONQ** | WEAKENED (minor) | -1.1% pre-market. |
+| **AVAV** | WEAKENED (minor) | -1.0% pre-market, still extended overall. |
+| **SNPS** | WEAKENED (minor) | -1.4% pre-market. |
+| **PL** | UNCHANGED | +0.8%, reports pm today, not yet reported. |
+
+Pre-market small-cap-tech shortlist: **none** — Technology sector scan returned 0 matches. Today's (2026-12-10) am earnings calendar confirmed unchanged from last night: nothing in the 3 sector-focus buckets before the open (CIEN beat $1.89 vs $1.66 est — tangential photonics/networking, not core; UEC miss — tangential energy, one-line note only).
 
 ## Today's recap (2026-12-09)
 
@@ -58,15 +86,15 @@
 | SIF | **No listed chain.** Disqualified for any options angle regardless of catalyst strength. |
 | SNPS, COHR | Not checked this pass — reassess if these firm up as fresh candidates. |
 
-## Ranking for tomorrow's open (preliminary — re-verify live)
+## Ranking for today's open (post-true-up)
 
-1. **AVGO** — fresh, confirmed, large beat; in-bucket (semis mega-cap). Best-credentialed new name, but check Step 6 structure live (big AH pop risks a gap-and-fade open).
-2. **MU** — already-held name still extending in AH with no catalyst fatigue; continuation candidate, but very extended off its base — don't chase cold, wait for a clean pullback/basing structure at the open.
-3. **SIF** — now a confirmed-catalyst name (correction from earlier "no catalyst" reads), but no options chain and already +20%+ into the move. Watch for a fresh basing structure rather than treating as a breakout.
-4. **COHR** — unexplained AH strength, needs the 8am true-up to find (or rule out) a catalyst before it's actionable.
-5. **KRMN, SMCI, IONQ, AVAV, SNPS** — standing watch, mostly "missed, not chasing" territory given how extended each already is; reassess live at the open for any fresh structure.
-6. **PL** — space systems, in-bucket, reports pm tomorrow — not a candidate until after that prints.
+1. **AVGO** — fresh, confirmed, large beat; in-bucket (semis mega-cap); holding and extending further pre-market. Best-credentialed candidate today. Still needs live Step 6 structure check at the open (big AH pop risks a gap-and-fade).
+2. **SIF** — real confirmed catalyst (yesterday's correction stands), but pre-market quote unusable (huge spread) and no options chain. Wait for regular-hours volume before treating as live.
+3. **MU** — cooling pre-market after yesterday's extension; needs a genuine pullback/basing structure, not a cold chase.
+4. **KRMN, SMCI, IONQ, AVAV, SNPS** — all fading modestly pre-market on top of already-extended moves; "missed, not chasing" territory unless something fresh shows up live at the open.
+5. **COHR, AAOI** — standing watch only, no bullish signal. COHR's apparent strength yesterday is now confirmed to have been noise (full round-trip, no catalyst). Not candidates today.
+6. **PL** — space systems, in-bucket, reports pm today — not a candidate until after that prints.
 
 ## Status
 
-Flat, 100% cash (~$2,015.55) heading into tomorrow. Today's FOMC reaction was a non-event for the broad market; the real action was entirely in individual earnings-catalyst names. Nothing here is pre-approved — all re-verified live at tomorrow's 9:40am opening-bell cycle, with the FOMC-outcome gap and COHR's unexplained AH strength as the two specific items for the 8am true-up to resolve first.
+Flat, 100% cash (~$2,015.55) heading into today. AVGO is the standout in-bucket candidate, holding its after-hours gain into the pre-market with a real, confirmed earnings catalyst. FOMC outcome from yesterday never confirmed via search (reading market tone from price action instead — indices firmed into the close, no panic). Nothing here is pre-approved — all re-verified live at today's 9:40am opening-bell cycle.
