@@ -10,7 +10,29 @@ What changed: day-trading/intraday scanning (9:40am opening bell, 11am/1pm/3pm c
 
 ## Candidates currently in focus
 
-*(Empty — this list starts fresh under the new mode. No account visibility exists, so this agent doesn't know what the user currently holds; sessions below will build this list from scratch going forward.)*
+*(Seeded 2026-12-10 evening session — see below. All figures below are unverified against live quotes/filings; re-check before acting.)*
+
+| Ticker | Bucket | Thesis (one line) | Key risk |
+|---|---|---|---|
+| **MU** | Tech/semis — undervalued | Large gap between price and analyst targets cited in recent commentary; stock well off highs despite a record earnings year | Memory is a commodity cycle — low multiple may reflect real doubt peak earnings persist, not a genuine bargain |
+| **COHR** | Tech/optoelectronics (preferred corridor) — upside | Reported NVDA ~$2B strategic tie-up through 2030, positioned in the AI-datacenter optical-interconnect buildout | Already richly valued vs. optoelectronics peers (30-60x fwd earnings cited); this is the same name that whipsawed twice this week with no confirmed catalyst either time |
+| **RLAY** | Pharma/biopharm — undervalued/cash-runway | Sub-$30, cash runway cited into 2029 among clinical-stage biotechs screened for balance-sheet strength | Standard binary clinical-trial-readout risk; continued cash burn without a near-term catalyst |
+| **LMT** | Energy+Defense/defense — mixed value/upside | Trading well below some recent analyst targets; won a $4.8B PAC-3 contract; one firm calls the defense group "underappreciated" | Program execution/cost-overrun history; views genuinely split (one firm cut target same period others raised) |
+| **DVN** | Energy+Defense/energy — undervalued/dividend | Morningstar cites ~21% discount to fair value estimate; just raised its quarterly dividend $0.24→$0.32 | Commodity-price exposure — any "fair value" estimate is itself sensitive to oil/gas price assumptions |
+
+---
+
+## 2026-12-10 — Evening recap (first session under new mode)
+
+**Market tone:** Could not confirm today's actual close via web search — same-day index levels generally aren't reliably searchable the evening of, and this will likely recur most evenings. If live market tone matters, the user's own broker/news app is a better same-day source than this agent's web search.
+
+**Today's after-close earnings (3 buckets):** None confirmed in semis/optoelectronics/quantum/cyber/space, pharma/biopharm/health, or energy/defense.
+
+**Tomorrow's (2026-12-11) scheduled catalysts:** Unconfirmed/conflicting across aggregator calendars — one lists only Edesa Biotech (EDSA, micro-cap) as pharma-adjacent; others show nothing. Earnings-calendar aggregators are proving unreliable without a primary-source (company IR) cross-check; flagging this as a standing limitation rather than re-litigating it every session.
+
+**Seed candidates:** Five names added above (MU, COHR, RLAY, LMT, DVN) spanning all three buckets — see table. Sourced mostly from opinion/aggregator pieces (Fool, Nasdaq, Barchart, Morningstar, TIKR) with inconsistent publish dates through 2026, none confirmed as of today specifically. Treat every number above as a starting point for your own verification, not a confirmed fact.
+
+**For tomorrow's pre-market session:** re-verify current prices/valuations on all five seed names against a live source before this list is treated as settled; try to pin down tomorrow's actual earnings calendar from a more reliable source than today's aggregators.
 
 ---
 
