@@ -1,4 +1,20 @@
-# Next-Day Watchlist — After-hours build 2026-12-09, trued up 8am 2026-12-10 (for today, Thursday 2026-12-10)
+# Research Log — Tech / Pharma-Biopharm-Health / Energy+Defense
+
+> **RESEARCH & SUGGESTIONS ONLY — NOT A TRADE LIST.** Nothing below is pre-approved or sized. The user executes every trade manually in the Robinhood app; this agent no longer has any account access (fully disconnected as of 2026-12-10, including read access) and never calls an order-placing tool. All research is done via web search.
+
+## MODE CHANGE — 2026-12-10, explicit user instruction
+
+> "I am going to approach the investing a bit differently. Having you continue to research and suggest trades. But I'll make the trades manually. And I'd like to re-write our rules to be focused on the markets I gave you recently, and finding under-valued stocks or ones with potential for significant gains. We will do less short term trading, and more buy and hold investing." Then, same day: "I've disconnected you from the account so you won't have ability to make trades... but you can suggest." Cadence set by the user: "I'd like to have your scans and research each morning, pre-market. Again at noon. Then an evening session to recap the day and overnight directions."
+
+What changed: day-trading/intraday scanning (9:40am opening bell, 11am/1pm/3pm cycles, 30-min position checks, 4x overnight defense checks, pre-close options check) is retired. Three sessions a day now — pre-market (~7:52am ET), noon (~11:47am ET), evening recap (~6:05pm ET) — all research-only, all via web search (no Robinhood tool access). Focus shifts from same-day catalysts to **undervalued names** (depressed valuation vs. peers/history, gap to analyst targets) and **names with significant multi-month upside potential** (credible growth catalyst, asymmetric risk/reward) within the same three sector buckets as before. This file is now a running research log — each session appends a dated section below rather than overwriting. Sizing is the user's call entirely; this agent never proposes a dollar amount or share count.
+
+## Candidates currently in focus
+
+*(Empty — this list starts fresh under the new mode. No account visibility exists, so this agent doesn't know what the user currently holds; sessions below will build this list from scratch going forward.)*
+
+---
+
+## Prior era archive (day-trading mode, through 2026-12-10) — kept for history only, not being added to further
 
 > **PROVISIONAL — RESEARCH ONLY. NOT A TRADE LIST.** Nothing below is pre-approved. Every entry must be re-verified against live price action and a fresh options chain (options currently suspended through 2026-12-31 anyway) before being treated as an actionable candidate.
 
