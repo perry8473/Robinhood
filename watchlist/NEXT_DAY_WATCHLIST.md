@@ -98,3 +98,7 @@ Pre-market small-cap-tech shortlist: **none** — Technology sector scan returne
 ## Status
 
 Flat, 100% cash (~$2,015.55) heading into today. AVGO is the standout in-bucket candidate, holding its after-hours gain into the pre-market with a real, confirmed earnings catalyst. FOMC outcome from yesterday never confirmed via search (reading market tone from price action instead — indices firmed into the close, no panic). Nothing here is pre-approved — all re-verified live at today's 9:40am opening-bell cycle.
+
+## 9:40am — AVGO entry, explicit user instruction
+
+At the 9:40am opening-bell cycle, AVGO scored 88 confidence (real/fresh confirmed earnings beat, $3.91 actual vs $3.75 est; clean gap-and-go structure with genuine higher lows; heavy volume; not near its 52-week high of $495, real room) and was surfaced for approval. Per explicit user instruction ("1 share of AVGO" then "stop at -3.5%"): bought **1 share @ $343.68**, stop placed at **$331.75 (-3.5%)**. COHR's renewed pre-market strength (+4.8%) was flagged as a caution item, not proposed — same name fully round-tripped a fake-looking spike just yesterday with no catalyst ever found. VNDA (+38.9%, no catalyst found anywhere) also flagged as suspicious, not scored.
