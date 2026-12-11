@@ -14,11 +14,11 @@ What changed: day-trading/intraday scanning (9:40am opening bell, 11am/1pm/3pm c
 
 | Ticker | Bucket | Thesis (one line) | Key risk |
 |---|---|---|---|
-| **MU** | Tech/semis — undervalued | Large gap between price and analyst targets cited in recent commentary; stock well off highs despite a record earnings year | Memory is a commodity cycle — low multiple may reflect real doubt peak earnings persist, not a genuine bargain |
-| **COHR** | Tech/optoelectronics (preferred corridor) — upside | Reported NVDA ~$2B strategic tie-up through 2030, positioned in the AI-datacenter optical-interconnect buildout | Already richly valued vs. optoelectronics peers (30-60x fwd earnings cited); this is the same name that whipsawed twice this week with no confirmed catalyst either time |
-| **RLAY** | Pharma/biopharm — undervalued/cash-runway | Sub-$30, cash runway cited into 2029 among clinical-stage biotechs screened for balance-sheet strength | Standard binary clinical-trial-readout risk; continued cash burn without a near-term catalyst |
-| **LMT** | Energy+Defense/defense — mixed value/upside | Trading well below some recent analyst targets; won a $4.8B PAC-3 contract; one firm calls the defense group "underappreciated" | Program execution/cost-overrun history; views genuinely split (one firm cut target same period others raised) |
-| **DVN** | Energy+Defense/energy — undervalued/dividend | Morningstar cites ~21% discount to fair value estimate; just raised its quarterly dividend $0.24→$0.32 | Commodity-price exposure — any "fair value" estimate is itself sensitive to oil/gas price assumptions |
+| **MU** | Tech/semis — undervalued | Large gap between price and analyst targets cited in recent commentary; stock well off highs despite a record earnings year. UNCHANGED 12/11 — no news dated this week found; next earnings cited 12/23 | Memory is a commodity cycle — low multiple may reflect real doubt peak earnings persist, not a genuine bargain |
+| **COHR** | Tech/optoelectronics (preferred corridor) — upside | Reported NVDA ~$2B strategic tie-up through 2030, positioned in the AI-datacenter optical-interconnect buildout. UNCHANGED 12/11 — most recent dated price point found is Nov 6 ($169.65); no fresh news this week | Already richly valued vs. optoelectronics peers (30-60x fwd earnings cited); this is the same name that whipsawed twice this week with no confirmed catalyst either time |
+| **RLAY** | Pharma/biopharm — undervalued/cash-runway | Sub-$30, cash runway cited into 2029; cash ~$849M as of Q3 (Nov 4). **STRENGTHENED 12/11 — real near-term catalyst: ASH presentation + corporate call Monday 2026-12-14** (updated vascular-anomalies data). Also completed an FDA meeting (Dec 7) on Phase 3 trial design (zovegalisib+atirmociclib+endocrine therapy, 1L PI3Kα-mutated breast cancer), trial starting early 2027 | Standard binary clinical-trial-readout risk; continued cash burn without a near-term catalyst |
+| **LMT** | Energy+Defense/defense — mixed value/upside | Trading well below some recent analyst targets; won a $4.8B PAC-3 contract; one firm calls the defense group "underappreciated". UNCHANGED 12/11, but flag: dated prices found this week (Nov 13 ~$596, Nov 6 ~$569) conflict with the lower $540-548 range implied yesterday — the "well below targets" framing needs a live-quote check before relying on it | Program execution/cost-overrun history; views genuinely split (one firm cut target same period others raised) |
+| **DVN** | Energy+Defense/energy — undervalued/dividend | Morningstar cites ~21% discount to fair value estimate; just raised its quarterly dividend $0.24→$0.32. UNCHANGED 12/11 — latest dated price found is Oct 30 (~$52.15); Citi cut target to $60 from $67, Jefferies cites $60 too (Buy maintained) | Commodity-price exposure — any "fair value" estimate is itself sensitive to oil/gas price assumptions |
 
 ---
 
@@ -144,3 +144,15 @@ At the 9:40am opening-bell cycle, AVGO scored 88 confidence (real/fresh confirme
 Per subsequent explicit user instruction ("1 share of COHR, same -2% stop"): bought **1 share @ $250.27**, stop placed at **$245.26 (-2%)**. Still no confirmed catalyst on COHR — this is a direct user override of the caution flag above, not a model-driven score.
 
 **Both stopped out within the hour:** AVGO $343.68 → $331.69 (-3.5%), COHR $250.27 → $245.27 (-2.0%). Two small, controlled losses — stops did their job. Account flat again.
+
+## 2026-12-11 — Pre-market session
+
+**Overnight/pre-market news on focus list:** Nothing dated this week (Dec 8-11) found for MU, COHR, LMT, or DVN — search isn't surfacing fresh news reliably, same limitation as last night. **RLAY is the exception and the one real find**: completed an FDA meeting (Dec 7) on Phase 3 trial design (zovegalisib+atirmociclib+endocrine therapy, 1L PI3Kα-mutated breast cancer; trial starts early 2027), and has a real near-term catalyst — **ASH presentation + corporate call on Monday 2026-12-14** (updated vascular-anomalies data). Cash position ~$849M as of Q3 (Nov 4 report). Status updates applied to the table above (RLAY promoted to STRENGTHENED; LMT flagged for a price discrepancy that needs a live check — dated sources this week showed $569-596 vs. the $540-548 range implied in the original seed).
+
+**Today's (2026-12-11) scheduled catalysts:** None confirmed in the three buckets. Earnings-calendar aggregators disagree with each other (one shows zero events, another lists ~10 with only Edesa Biotech — a micro-cap, not core to our buckets — tangentially pharma). Not treating any aggregator date as reliable without a primary-source cross-check.
+
+**Fresh candidates:** None surfaced today — ran the search budget on verifying the existing five rather than forcing a new name without real signal.
+
+**Standing limitation, now two sessions running:** web search is not reliably surfacing same-day or even this-week news/prices for these names. Most "current" data found is actually 1-5 weeks old. Treat every price/valuation figure in this file as a starting point for the user's own live-quote check, not a current fact. If this keeps happening, it may be worth revisiting the web-search-only approach — flagging for awareness, not proposing a change unprompted.
+
+**For the noon check-in:** watch for RLAY's Dec 14 date approaching; otherwise little to re-check given no fresh news found this morning.
