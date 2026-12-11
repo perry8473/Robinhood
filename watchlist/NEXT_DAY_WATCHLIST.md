@@ -12,6 +12,8 @@ What changed: day-trading/intraday scanning (9:40am opening bell, 11am/1pm/3pm c
 
 **2026-12-11, per explicit user instruction ("I entered COHR, MU and RLAY with trailing stops. We will see how they do"):** user bought **COHR, MU, and RLAY** in the Robinhood app, each with a trailing stop they set and manage themselves. This agent has no account access and does not know entry prices, share counts, or stop levels — the user owns all of that. Going forward, track these three as **held**, not just research ideas: keep following their thesis/news closely each session (that's still this agent's job), but do not suggest "entering" them again, and never suggest a stop level or sizing — that's the user's own position to manage. Treat any material negative development as worth flagging promptly rather than waiting for the next scheduled session.
 
+**Risk profile as described by the user (2026-12-11):** COHR's trailing stop is already locked in above cost basis (risk-free from here if it reverses). MU and RLAY would cost at most ~2-3% if stopped out. Good downside discipline on entry.
+
 ## Candidates currently in focus (research ideas, not held)
 
 *(Seeded 2026-12-10 evening session — see below. All figures below are unverified against live quotes/filings; re-check before acting.)*
