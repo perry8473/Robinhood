@@ -162,3 +162,15 @@ Per subsequent explicit user instruction ("1 share of COHR, same -2% stop"): bou
 **Standing limitation, now two sessions running:** web search is not reliably surfacing same-day or even this-week news/prices for these names. Most "current" data found is actually 1-5 weeks old. Treat every price/valuation figure in this file as a starting point for the user's own live-quote check, not a current fact. If this keeps happening, it may be worth revisiting the web-search-only approach — flagging for awareness, not proposing a change unprompted.
 
 **For the noon check-in:** watch for RLAY's Dec 14 date approaching; otherwise little to re-check given no fresh news found this morning.
+
+## 2026-12-11 — Noon check-in
+
+**Market tone:** Still can't confirm today's session (search lag, same limitation as every prior session). Last confirmed data point: Dec 8 close (SPX 7,257.08 +0.5%, described as "still turbulent").
+
+**COHR / MU / RLAY (held):** No news dated this week on any of the three. RLAY: no new catalyst beyond the already-logged Dec 14 ASH date, but found a **May 2026 $175M common-stock offering** — adding as a dilution-risk data point (tempers the cash-runway thesis slightly).
+
+**LMT (watch-only):** Found a **June 2026 $35B UCA contract award for missile-defense production expansion** — adding as contract-pipeline strength. Price data still conflicting/unreliable (not live-checked).
+
+**DVN (watch-only):** Jefferies cut target to $60 (from $63), converging with Citi's $60 (from $67) already logged — two firms now at the same number.
+
+**New candidates:** None this checkpoint.
