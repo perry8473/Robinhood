@@ -174,3 +174,20 @@ Per subsequent explicit user instruction ("1 share of COHR, same -2% stop"): bou
 **DVN (watch-only):** Jefferies cut target to $60 (from $63), converging with Citi's $60 (from $67) already logged — two firms now at the same number.
 
 **New candidates:** None this checkpoint.
+
+## 2026-12-11 — Evening recap
+
+**Market tone:** Still unconfirmed — same search-lag limitation as every session this week, even end-of-day Friday. This is now a consistent pattern across all 4 sessions so far, not a one-off.
+
+**After-close earnings (3 buckets):** None confirmed.
+
+**Held positions (COHR, MU, RLAY):**
+- **MU — real new catalyst found: earnings call confirmed for Thursday 2026-12-17.** Worth watching given it's a held position with a trailing stop; a report that week could move the stock meaningfully either direction.
+- COHR: no fresh news; most recent dated price point found is Nov 9 ($226.54). Bernstein initiated Outperform/$350 target in early Oct (unverified against a current price).
+- RLAY: no new info beyond the already-logged Dec 14 ASH date and May dilution note.
+
+**Watch-only (LMT, DVN):** No news dated this week. LMT: a Nov piece noted a ~2.4% drop after a contract deemed "too small" (~$1.4B/yr through 2032) — tempers the contract-pipeline thesis slightly. Two unverified, single-source snippets worth tracking but not treating as fact: a proposed $1.5T 2027 defense budget (relevant to LMT if real) and markets "pricing a December Fed rate hike" (relevant to overall tone) — neither corroborated by a second source.
+
+**Scheduled for the week of Dec 14:** RLAY's ASH presentation (Monday 12/14) remains the one confirmed event. No other semis/pharma/defense name confirmed reporting that Monday specifically.
+
+**For Monday's pre-market session:** two live catalysts now on the calendar for held positions — RLAY (Mon 12/14, ASH data) and MU (Thu 12/17, earnings). Keep both front and center.
