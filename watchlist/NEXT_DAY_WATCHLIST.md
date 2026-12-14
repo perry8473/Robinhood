@@ -22,11 +22,11 @@ What changed: day-trading/intraday scanning (9:40am opening bell, 11am/1pm/3pm c
 
 | Ticker | Bucket | Thesis (one line) | Key risk |
 |---|---|---|---|
-| **MU** | Tech/semis — undervalued | Large gap between price and analyst targets cited in recent commentary; stock well off highs despite a record earnings year. Closed 12/12 (small gain) after 1-day hold. **Earnings confirmed Thu 2026-12-17** — live catalyst to watch for a possible re-entry setup | Memory is a commodity cycle — low multiple may reflect real doubt peak earnings persist, not a genuine bargain |
-| **COHR** | Tech/optoelectronics (preferred corridor) — upside | Reported NVDA ~$2B strategic tie-up through 2030, positioned in the AI-datacenter optical-interconnect buildout. Closed 12/12 (small gain) after 1-day hold; most recent dated price point found is Nov 9 ($226.54), Bernstein Outperform/$350 target (early Oct, unverified) | Already richly valued vs. optoelectronics peers (30-60x fwd earnings cited); this is the name that's now whipsawed multiple times with no confirmed catalyst |
-| **RLAY** | Pharma/biopharm — undervalued/cash-runway | Sub-$30, cash runway cited into 2029; cash ~$849M as of Q3 (Nov 4); May 2026 $175M stock offering (dilution-risk note). Closed 12/12 (small gain) after 1-day hold. **Real near-term catalyst still ahead: ASH presentation + corporate call Monday 2026-12-14** (updated vascular-anomalies data) — worth watching for a possible re-entry setup around that date | Standard binary clinical-trial-readout risk; continued cash burn without a near-term catalyst |
-| **LMT** | Energy+Defense/defense — mixed value/upside | Trading well below some recent analyst targets; won a $4.8B PAC-3 contract; one firm calls the defense group "underappreciated". UNCHANGED 12/11, but flag: dated prices found this week (Nov 13 ~$596, Nov 6 ~$569) conflict with the lower $540-548 range implied yesterday — the "well below targets" framing needs a live-quote check before relying on it | Program execution/cost-overrun history; views genuinely split (one firm cut target same period others raised) |
-| **DVN** | Energy+Defense/energy — undervalued/dividend | Morningstar cites ~21% discount to fair value estimate; just raised its quarterly dividend $0.24→$0.32. UNCHANGED 12/11 — latest dated price found is Oct 30 (~$52.15); Citi cut target to $60 from $67, Jefferies cites $60 too (Buy maintained) | Commodity-price exposure — any "fair value" estimate is itself sensitive to oil/gas price assumptions |
+| **MU** | Tech/semis — undervalued | **STRENGTHENED 12/14** — leading the chip rally, +3.7% to ~$736 on 12/11, up 155% YTD. Goldman upgraded to Buy Dec 3 (despite cutting target $1,250→$1,100 — upgrade is the stronger signal). Committed supply deals past 2031 (Dec 1); $35B buyback authorization went active Dec 9. **Earnings confirmed Thu 2026-12-17**, guided $61.5B revenue ±$1.5B, GAAP EPS $37.84±$1.00; options pricing ~7% post-earnings move | Memory is a commodity cycle — low multiple may reflect real doubt peak earnings persist, not a genuine bargain; also now a crowded trade after a 155% YTD run |
+| **COHR** | Tech/optoelectronics (preferred corridor) — upside | Choppy week, no company-specific driver: +9.6% Dec 1 (broad AI move), -9.5% Dec 4 (AI-sector selloff), +3.84% Dec 9-10 (tech-conference appearance). Fundamentals: sales +50% YoY (Sept qtr). **New risk data point: debt ~$4.0B vs. cash ~$1.55B** — meaningful leverage not previously logged. Next earnings not until Feb 2027 (unconfirmed) | Already richly valued vs. optoelectronics peers (30-60x fwd earnings cited); whipsawed multiple times with no confirmed catalyst; now also a real leverage/balance-sheet risk on top of the valuation risk |
+| **RLAY** | Pharma/biopharm — undervalued/cash-runway | Cash runway cited into 2029; cash ~$849M as of Q3; May 2026 $175M stock offering (dilution-risk note). **TODAY: ASH oral presentation 4:00-4:15pm ET (Abstract #878), updated ReInspire Phase 1/2 data on zovegalisib for PIK3CA-driven vascular malformations (32 patients, 3 dose levels, vs. the May 2026 ISSVA readout), corporate call 4:45pm ET.** Last dated price $19.87 (Dec 4); market cap $2.42B-$4.0B depending on source (unreconciled — check live). Results not yet out as of this session | Standard binary clinical-trial-readout risk; today's result could go either way — check back after 4:45pm ET call |
+| **LMT** | Energy+Defense/defense — mixed value/upside | **New contract: $827.2M Navy eCASS deal (Dec 2-3, FRP3 IDIQ, work through Dec 2032)**; 15-year India/Tata Advanced Systems partnership anniversary noted Dec 3. Price data still unreconciled across sources (Nov 13 ~$596 vs. Nov 6 ~$569 vs. lower figures implied earlier) — needs a live-quote check | Program execution/cost-overrun history; views genuinely split (one firm cut target same period others raised) |
+| **DVN** | Energy+Defense/energy — undervalued/dividend | Dividend $0.32/share **confirmed: record date Dec 15, payable Dec 30**. Morningstar ~21% discount to fair value (unverified vs. current price). **New, unconfirmed: one headline references activist investors renewing pressure for a sale, CEO calling it a distraction** — not yet corroborated by a second source, worth a follow-up search | Commodity-price exposure; also now a potential activist-overhang situation if the sale-pressure item is real — needs verification |
 
 ---
 
@@ -193,3 +193,21 @@ Per subsequent explicit user instruction ("1 share of COHR, same -2% stop"): bou
 **Scheduled for the week of Dec 14:** RLAY's ASH presentation (Monday 12/14) remains the one confirmed event. No other semis/pharma/defense name confirmed reporting that Monday specifically.
 
 **For Monday's pre-market session:** two live catalysts now on the calendar for held positions — RLAY (Mon 12/14, ASH data) and MU (Thu 12/17, earnings). Keep both front and center.
+
+## 2026-12-14 — Pre-market session
+
+Search worked noticeably better this session — real, dated, this-week info surfaced for 4 of 5 focus names (COHR, MU, LMT, DVN), a change from the consistent stale-data problem of every prior session.
+
+**Today's priority: RLAY's ASH presentation (4:00-4:15pm ET) and corporate call (4:45pm ET)** — full session/abstract details confirmed (see table above). Result not yet known; check back after the call.
+
+**MU** strengthened — leading the current chip rally (+3.7% on 12/11, +155% YTD), Goldman upgrade Dec 3, committed supply deals and an active $35B buyback. Earnings Thursday 12/17 remains the next big date.
+
+**COHR** — no fresh catalyst, just chop tied to broader AI-sector sentiment swings. New and worth noting: real leverage on the balance sheet (~$4B debt vs. ~$1.55B cash) that hadn't surfaced before.
+
+**LMT** — new $827.2M Navy contract (Dec 2-3). Price data across sources still doesn't reconcile; a live quote is needed before trusting the valuation framing.
+
+**DVN** — dividend record date confirmed for Dec 15. One unconfirmed, single-source item (activist pressure for a sale) flagged for follow-up, not treated as fact.
+
+**No new candidates** this session — focus was on bringing the existing five up to date, which search finally allowed.
+
+**For later today/the noon check-in:** RLAY's ASH data and call happen this afternoon — the noon session will be before the result, but the evening recap should have it.
