@@ -211,3 +211,19 @@ Search worked noticeably better this session — real, dated, this-week info sur
 **No new candidates** this session — focus was on bringing the existing five up to date, which search finally allowed.
 
 **For later today/the noon check-in:** RLAY's ASH data and call happen this afternoon — the noon session will be before the result, but the evening recap should have it.
+
+## 2026-12-14 — Noon check-in
+
+**Market tone:** Still unconfirmable for today. Most recent real data: Dec 8 (SPX +0.5%) and Dec 7 (SPX -1%, Nasdaq -1.5%, Tesla called off SpaceX merger talks) — so the week opened on a weak note before today.
+
+**MU:** One undated snapshot cited ~$605 (down 32% in a month amid an "AI infrastructure selloff") — this **conflicts sharply** with last week's confirmed $736/+155% YTD figures and can't be dated, so flagging as unreliable rather than a confirmed reversal. Needs a live-quote check; don't treat either figure as settled.
+
+**COHR:** No change.
+
+**LMT:** Found an older but real data point — a June 2026 $35B THAAD production-quadrupling contract (7-year undefinitized action). Benzinga notes no upcoming earnings scheduled. Price still unreconciled across sources.
+
+**DVN — activist situation upgraded from rumor to confirmed:** Toms Capital (since ~Sept) and Kimmeridge are both multi-source-confirmed pushing for a sale/strategic alternatives, intensifying in November after Devon ruled out further asset sales. Citi downgraded Buy→Neutral back in June as Toms built its stake. This is a real overhang/catalyst now, not speculation — could cut either way (forced sale = upside, prolonged fight = distraction).
+
+**RLAY:** Event is this afternoon (4pm/4:45pm ET) — nothing yet, as expected.
+
+**No new candidates.**
