@@ -241,3 +241,7 @@ Search worked noticeably better this session — real, dated, this-week info sur
 **COHR, LMT, DVN:** no new developments today beyond what's logged.
 
 **For tomorrow's pre-market session:** priority is (1) RLAY's actual stock reaction to today's ASH data, (2) resolving the MU earnings-date conflict.
+
+## Note — user-confirmed market tone, 2026-12-14 close (added 2026-12-15)
+
+Per the user: broad market dropped **~1%** on 2026-12-14 — the one real confirmation of that day's tone this agent couldn't get via search. Context for RLAY's positive ASH readout landing against a down tape, and for MU/COHR/LMT/DVN's moves that day. User is watching RLAY specifically at today's open, plus other names, given the broad weakness.
