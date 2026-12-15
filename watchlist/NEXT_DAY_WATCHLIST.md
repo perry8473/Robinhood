@@ -275,3 +275,7 @@ Per the user: broad market dropped **~1%** on 2026-12-14 — the one real confir
 ## Note — user-confirmed RLAY price action (2026-12-15)
 
 Per the user: **RLAY is pushing above $22.50 today, climbing for the last several days from a sub-$19 base** — roughly +18%+ from the ~$19.30 (12/11) reference point logged earlier. This confirms the market's reaction to Monday's positive ASH data (VRR 75%, accelerated-approval pathway) was genuinely positive, resolving what search couldn't surface across three sessions. The name is now meaningfully extended off its recent base — worth noting for anyone considering a fresh entry at this point vs. the base that existed before the catalyst.
+
+## Note — RLAY stop-out context (2026-12-15, per user)
+
+Clarifying the earlier RLAY closed-position entry: the trailing stop triggered on a small pullback last Friday (12/11) around **$20**, locking in the small gain already logged. Since then RLAY is **up more than 10% from that stop-out level** (now above $22.50, per the note above) — the tight stop protected the gain but meant missing most of this week's ASH-driven rally. Worth keeping in mind as a pattern if it recurs: a tight trailing stop on a name with a dated near-term catalyst can exit right before the catalyst actually plays out. Not a rule change, just a lesson logged for context.
