@@ -286,3 +286,17 @@ User asked whether COHR/LMT's pullback off recent highs means they're "valued ah
 
 - **COHR**: pullback looks more like unwinding an extended, sentiment-driven run (one source blames a broad optical-sector swing, another insider/major-holder selling — not fresh fundamental deterioration) than a value opportunity opening up. Still expensive on a forward-earnings basis with real leverage (already logged); views split — one bear case ($201.63 target) implies ~20% more downside even from a lower price. Read: "correcting from frothy, not objectively cheap yet."
 - **LMT**: looks more like price lagging fundamentals — consensus analyst targets cluster $650-690 against an apparently lower current price (unconfirmed exact level), and the contract backlog keeps growing (eCASS $827M, Hellfire/JAGM $720M, earlier THAAD/PAC-3 items) without a re-rating. But analyst consensus itself is Hold-heavy (12 Hold vs 10 Buy of 23) — not a strongly bullish call, just a modest, real gap. Read: "closer to a genuine 'ahead of itself on the downside' case than COHR, but not a screaming buy per the Street."
+
+## 2026-12-15 — Evening recap
+
+**Market tone:** Still unconfirmed for today — now ~8 sessions running where same-day/next-day data hasn't been reliably searchable. This is a durable limitation of the web-search-only approach, not a one-off; flagging it plainly rather than re-discovering it each session.
+
+**COHR, LMT:** No news dated today beyond what's already logged. LMT background reconfirmed: June $35B THAAD UCA, Oct post-Q3 beat (+9% to $602.75 that day), March peak $683. Price across all sources remains genuinely unreconciled — a live quote is the only way to know where it actually sits.
+
+**RLAY analyst reaction to the ASH data: not found**, and an important caveat — the search results that did come back were about a *different* RLAY program (lirafugratinib, out-licensed to Elevar; separately RLY-2608 data) unrelated to the zovegalisib/vascular-malformation thesis being tracked here. Not conflating those with the current catalyst.
+
+**Tomorrow (Dec 16):** no confirmed semis/pharma/defense earnings found.
+
+**No new candidates.**
+
+**Standing note for future sessions:** same-day data reliability has been the recurring theme of every session since mode change. Worth considering whether the user wants to adjust the research approach at some point, but not proposing a change unprompted — noting it here so it's visible in the log rather than re-flagged fresh each time.
