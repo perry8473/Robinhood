@@ -257,3 +257,17 @@ Per the user: broad market dropped **~1%** on 2026-12-14 — the one real confir
 **Today's (Dec 15) scheduled catalysts:** none confirmed in the three buckets — aggregators disagree as usual (278 vs. 14 vs. 0 companies listed).
 
 **No new candidates** — search budget went to resolving the two priority items.
+
+## 2026-12-15 — Noon check-in
+
+**Market tone:** Still unconfirmed for today. Last real data point: Dec 8 (SPX -1.20%, Nasdaq -1.69%) — the rough-week pattern continues to be the only confirmed backdrop.
+
+**RLAY:** Stock reaction still not found (2 sessions running). One useful context point: a Jefferies conference summary had management watching for the response rate to hold "near 60%" going into ASH — Monday's 75% beat that watched threshold, a mildly bullish read on its own. Also found a rough precedent: a prior positive readout in May 2026 saw RLAY shares rise ~8% (despite a simultaneous secondary offering same day). Not a prediction, just context.
+
+**COHR:** Found one unconfirmed, undated item worth a follow-up — a reported ~$400M divestiture of its aerospace & defense business as part of a "strategic realignment." If real, this reduces COHR's defense-adjacent exposure (it's already tracked as Tech/optoelectronics, not Energy+defense, so this doesn't change its bucket, but it's a real business-mix change worth confirming).
+
+**LMT:** New contract-pipeline item — a $720.1M Army Hellfire/JAGM missile production modification (Year 4), date within December unconfirmed.
+
+**MU, DVN:** No news.
+
+**No new candidates.**
