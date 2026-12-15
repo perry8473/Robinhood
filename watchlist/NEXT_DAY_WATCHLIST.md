@@ -279,3 +279,10 @@ Per the user: **RLAY is pushing above $22.50 today, climbing for the last severa
 ## Note — RLAY stop-out context (2026-12-15, per user)
 
 Clarifying the earlier RLAY closed-position entry: the trailing stop triggered on a small pullback last Friday (12/11) around **$20**, locking in the small gain already logged. Since then RLAY is **up more than 10% from that stop-out level** (now above $22.50, per the note above) — the tight stop protected the gain but meant missing most of this week's ASH-driven rally. Worth keeping in mind as a pattern if it recurs: a tight trailing stop on a name with a dated near-term catalyst can exit right before the catalyst actually plays out. Not a rule change, just a lesson logged for context.
+
+## Note — COHR vs. LMT pullback framing, per user question (2026-12-15)
+
+User asked whether COHR/LMT's pullback off recent highs means they're "valued ahead" (i.e., underpriced relative to fundamentals now). No dated Dec 15 price confirmed for either, so this is directional, not precise:
+
+- **COHR**: pullback looks more like unwinding an extended, sentiment-driven run (one source blames a broad optical-sector swing, another insider/major-holder selling — not fresh fundamental deterioration) than a value opportunity opening up. Still expensive on a forward-earnings basis with real leverage (already logged); views split — one bear case ($201.63 target) implies ~20% more downside even from a lower price. Read: "correcting from frothy, not objectively cheap yet."
+- **LMT**: looks more like price lagging fundamentals — consensus analyst targets cluster $650-690 against an apparently lower current price (unconfirmed exact level), and the contract backlog keeps growing (eCASS $827M, Hellfire/JAGM $720M, earlier THAAD/PAC-3 items) without a re-rating. But analyst consensus itself is Hold-heavy (12 Hold vs 10 Buy of 23) — not a strongly bullish call, just a modest, real gap. Read: "closer to a genuine 'ahead of itself on the downside' case than COHR, but not a screaming buy per the Street."
