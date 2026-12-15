@@ -271,3 +271,7 @@ Per the user: broad market dropped **~1%** on 2026-12-14 — the one real confir
 **MU, DVN:** No news.
 
 **No new candidates.**
+
+## Note — user-confirmed RLAY price action (2026-12-15)
+
+Per the user: **RLAY is pushing above $22.50 today, climbing for the last several days from a sub-$19 base** — roughly +18%+ from the ~$19.30 (12/11) reference point logged earlier. This confirms the market's reaction to Monday's positive ASH data (VRR 75%, accelerated-approval pathway) was genuinely positive, resolving what search couldn't surface across three sessions. The name is now meaningfully extended off its recent base — worth noting for anyone considering a fresh entry at this point vs. the base that existed before the catalyst.
