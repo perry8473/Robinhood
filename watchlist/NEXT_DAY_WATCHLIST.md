@@ -22,7 +22,7 @@ What changed: day-trading/intraday scanning (9:40am opening bell, 11am/1pm/3pm c
 
 | Ticker | Bucket | Thesis (one line) | Key risk |
 |---|---|---|---|
-| **MU** | Tech/semis — undervalued | Leading the chip rally per last week's data, up 155% YTD. **Earnings date conflict found 12/14: one source (StreetInsider) now says 12/23, vs. 12/17 logged previously — unresolved, needs a primary-source check (company IR) before trusting either date.** Price also conflicting (undated snapshots range $384-$1,029 — unreliable) | Memory is a commodity cycle — low multiple may reflect real doubt peak earnings persist, not a genuine bargain; also now a crowded trade after a big YTD run |
+| **MU** | Tech/semis — undervalued | Leading the chip rally per last week's data, up 155% YTD. **Earnings date RESOLVED 12/15: Thursday 2026-12-17, 2:30pm MT confirmed — per Micron's own Nov 19 announcement; the conflicting "12/23"/"not yet announced" sources predate that and are stale.** Q1 FY27 guidance: revenue $60-63B | Memory is a commodity cycle — low multiple may reflect real doubt peak earnings persist, not a genuine bargain; also now a crowded trade after a big YTD run |
 | **COHR** | Tech/optoelectronics (preferred corridor) — upside | Choppy week, no company-specific driver: +9.6% Dec 1 (broad AI move), -9.5% Dec 4 (AI-sector selloff), +3.84% Dec 9-10 (tech-conference appearance). Fundamentals: sales +50% YoY (Sept qtr). Debt ~$4.0B vs. cash ~$1.55B — meaningful leverage. Next earnings not until Feb 2027 (unconfirmed) | Already richly valued vs. optoelectronics peers (30-60x fwd earnings cited); whipsawed multiple times with no confirmed catalyst; now also a real leverage/balance-sheet risk on top of the valuation risk |
 | **RLAY** | Pharma/biopharm — undervalued/cash-runway | **STRENGTHENED 12/14 — positive ASH readout, multi-sourced (STAT News, company IR, GlobeNewswire):** volumetric response rate (VRR) in the dose-randomization group **improved to 75% (24/32 patients), up from 60%** in the prior analysis; the once-daily 400mg recommended Phase 2 dose showed 61% VRR (14/23, less mature data). Safety: mostly low-grade, manageable, reversible AEs. **Following the FDA meeting, Relay is expanding the study to pursue accelerated approval** — topline results expected end of 2027. Stock reaction to today's news unconfirmed (last dated quote $19.30, Dec 11 close, +2.12%) | Standard binary clinical-trial-readout risk now resolved positively for this readout, but accelerated-approval pathway still has execution/regulatory risk ahead; cash runway and May 2026 dilution note still apply |
 | **LMT** | Energy+Defense/defense — mixed value/upside | **New contract: $827.2M Navy eCASS deal (Dec 2-3, FRP3 IDIQ, work through Dec 2032)**; 15-year India/Tata Advanced Systems partnership anniversary noted Dec 3. Price data still unreconciled across sources (Nov 13 ~$596 vs. Nov 6 ~$569 vs. lower figures implied earlier) — needs a live-quote check | Program execution/cost-overrun history; views genuinely split (one firm cut target same period others raised) |
@@ -245,3 +245,15 @@ Search worked noticeably better this session — real, dated, this-week info sur
 ## Note — user-confirmed market tone, 2026-12-14 close (added 2026-12-15)
 
 Per the user: broad market dropped **~1%** on 2026-12-14 — the one real confirmation of that day's tone this agent couldn't get via search. Context for RLAY's positive ASH readout landing against a down tape, and for MU/COHR/LMT/DVN's moves that day. User is watching RLAY specifically at today's open, plus other names, given the broad weakness.
+
+## 2026-12-15 — Pre-market session
+
+**MU earnings date resolved: Thursday 2026-12-17, confirmed via Micron's own Nov 19 announcement** (not a third-party aggregator guess). See updated table row.
+
+**RLAY's stock reaction to Monday's ASH data: still not found.** No post-presentation coverage has indexed yet — same lag pattern as the data itself took a day to surface. One useful bit of context found: analysts are comparing RLAY's readout favorably to Novartis's Vijoice (11% ORR, failed Phase 2) for the same indication, which is a meaningfully different bar than RLAY's 75%/61% VRR figures, though VRR and ORR aren't the same endpoint — worth keeping in mind as a rough competitive reference, not a direct comparison. The user mentioned watching RLAY at today's open directly — that's likely the better source for the actual reaction at this point than search.
+
+**COHR, LMT, DVN:** no news dated this week on any of them; price data remains unreconciled across sources for COHR and LMT specifically — needs a live-quote check before trusting any cited figure.
+
+**Today's (Dec 15) scheduled catalysts:** none confirmed in the three buckets — aggregators disagree as usual (278 vs. 14 vs. 0 companies listed).
+
+**No new candidates** — search budget went to resolving the two priority items.
