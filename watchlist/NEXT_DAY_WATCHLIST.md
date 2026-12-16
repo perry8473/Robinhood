@@ -328,3 +328,19 @@ User asked whether COHR/LMT's pullback off recent highs means they're "valued ah
 **COHR:** No change.
 
 **No new candidates.**
+
+## 2026-12-16 — Evening recap
+
+**No MU results tonight — confirmed still reporting tomorrow, Thu 12/17, 2:30pm MT.** (Catching my own error here: I mis-framed this session's research request as "tonight," but the file already had the correct date from this morning. No results exist yet; check after tomorrow's close/call.)
+
+**MU pre-earnings run-up: price data unreconciled**, two sources conflict sharply (one implies +158% YTD, another +61.78% YTD with a $461.73 close) — flagging both as unreliable rather than picking one. Historical precedent check (old quarters, not this one): MU's post-earnings reaction has been genuinely inconsistent — a blowout-but-muted-reaction case, a +16%-on-blowout case, and a "fell 4% despite good results, priced in" case all exist in its history. No reliable pattern to lean on; this report could go either way regardless of the actual numbers.
+
+**Market tone:** Still unconfirmed for today.
+
+**COHR:** One dated point found — Nov 18 Schwab snapshot, $211.14, 52-week range $130.42-$440.00. No Dec 16 news.
+
+**RLAY, LMT, DVN:** No news found today at all.
+
+**No new candidates.**
+
+**For tomorrow's pre-market session: MU's earnings reaction is the clear priority.**
