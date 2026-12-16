@@ -312,3 +312,19 @@ User asked whether COHR/LMT's pullback off recent highs means they're "valued ah
 **No new candidates.**
 
 **For tomorrow's pre-market session:** MU's earnings reaction will be the first thing to check.
+
+## 2026-12-16 — Noon check-in
+
+**Market tone:** Still unconfirmed for today. One unverified reference found to a Fed rate hike (25bp to 4.00-4.25%) — not corroborated by a second source, flagging for awareness only, not as fact. SPX has been trading roughly 7,200-7,260 this week per earlier logged data.
+
+**MU:** One search result claiming +4.5% at $1,185 with a 17.6% earnings-day swing expectation appears to reference a stale/wrong-quarter article ("Q3 earnings") — conflicts with everything else logged and is being discarded as unreliable, not used.
+
+**RLAY:** Confirmed the May 2026 offering detail: 22,916,667 shares at $12.00 (= the $175M raise already logged). Nothing new this week.
+
+**LMT:** Small addition — a September 2026 $150M contract win, additive to the pipeline.
+
+**DVN — activist timeline detail found:** Toms Capital's sale push was reported via CNBC on Sept 23, 2026 (stock rose 3.2% to $48.43 that day). Also: before November's escalation, DVN was up only 17% YTD vs. 38% for the broader energy sector — real underperformance that supports the activist's argument for a sale.
+
+**COHR:** No change.
+
+**No new candidates.**
