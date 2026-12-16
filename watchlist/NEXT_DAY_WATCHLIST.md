@@ -22,7 +22,7 @@ What changed: day-trading/intraday scanning (9:40am opening bell, 11am/1pm/3pm c
 
 | Ticker | Bucket | Thesis (one line) | Key risk |
 |---|---|---|---|
-| **MU** | Tech/semis — undervalued | Leading the chip rally per last week's data, up 155% YTD. **Earnings date RESOLVED 12/15: Thursday 2026-12-17, 2:30pm MT confirmed — per Micron's own Nov 19 announcement; the conflicting "12/23"/"not yet announced" sources predate that and are stale.** Q1 FY27 guidance: revenue $60-63B | Memory is a commodity cycle — low multiple may reflect real doubt peak earnings persist, not a genuine bargain; also now a crowded trade after a big YTD run |
+| **MU** | Tech/semis — undervalued | **Earnings TOMORROW, Thu 2026-12-17 after close** (date reconfirmed again 12/16 by Barchart/Yahoo; the "12/23" sources remain stale). Consensus ~$38.29 EPS / ~$61.83B revenue, close to Micron's own guidance ($38.15 EPS / $61.5B). Options-implied move ~7.7-13.5% depending on source/date measured (most recent, Schaeffer's 12/14, says ~7.7%) — historical avg post-earnings swing ~8.8%, last 10 reports averaged 9.4%, with a mixed record of options pricing vs. realized move (June: priced 11.2%, realized 15.7%; Sept: priced 7.4%, realized 3.0%). Schaeffer's Volatility Scorecard 82/100 — MU has tended to beat implied-vol expectations over the past year, a bullish-skew signal, not a forecast | Memory is a commodity cycle — low multiple may reflect real doubt peak earnings persist, not a genuine bargain; also now a crowded trade after a big YTD run; earnings is a binary event that could cut either way despite the bullish skew |
 | **COHR** | Tech/optoelectronics (preferred corridor) — upside | Choppy week, no company-specific driver: +9.6% Dec 1 (broad AI move), -9.5% Dec 4 (AI-sector selloff), +3.84% Dec 9-10 (tech-conference appearance). Fundamentals: sales +50% YoY (Sept qtr). Debt ~$4.0B vs. cash ~$1.55B — meaningful leverage. Next earnings not until Feb 2027 (unconfirmed) | Already richly valued vs. optoelectronics peers (30-60x fwd earnings cited); whipsawed multiple times with no confirmed catalyst; now also a real leverage/balance-sheet risk on top of the valuation risk |
 | **RLAY** | Pharma/biopharm — undervalued/cash-runway | **STRENGTHENED 12/14 — positive ASH readout, multi-sourced (STAT News, company IR, GlobeNewswire):** volumetric response rate (VRR) in the dose-randomization group **improved to 75% (24/32 patients), up from 60%** in the prior analysis; the once-daily 400mg recommended Phase 2 dose showed 61% VRR (14/23, less mature data). Safety: mostly low-grade, manageable, reversible AEs. **Following the FDA meeting, Relay is expanding the study to pursue accelerated approval** — topline results expected end of 2027. Stock reaction to today's news unconfirmed (last dated quote $19.30, Dec 11 close, +2.12%) | Standard binary clinical-trial-readout risk now resolved positively for this readout, but accelerated-approval pathway still has execution/regulatory risk ahead; cash runway and May 2026 dilution note still apply |
 | **LMT** | Energy+Defense/defense — mixed value/upside | **New contract: $827.2M Navy eCASS deal (Dec 2-3, FRP3 IDIQ, work through Dec 2032)**; 15-year India/Tata Advanced Systems partnership anniversary noted Dec 3. Price data still unreconciled across sources (Nov 13 ~$596 vs. Nov 6 ~$569 vs. lower figures implied earlier) — needs a live-quote check | Program execution/cost-overrun history; views genuinely split (one firm cut target same period others raised) |
@@ -300,3 +300,15 @@ User asked whether COHR/LMT's pullback off recent highs means they're "valued ah
 **No new candidates.**
 
 **Standing note for future sessions:** same-day data reliability has been the recurring theme of every session since mode change. Worth considering whether the user wants to adjust the research approach at some point, but not proposing a change unprompted — noting it here so it's visible in the log rather than re-flagged fresh each time.
+
+## 2026-12-16 — Pre-market session
+
+**MU reports earnings tomorrow (Thu 12/17, after close)** — the key near-term event on the focus list. Consensus is tight against Micron's own guidance (little surprise expected on the headline numbers), but options are pricing a real move either way (~7.7-13.5% depending on source, historically averaging ~8.8-9.4%). Worth noting options pricing has both under- and over-shot the actual move in recent quarters — no reliable edge there. Schaeffer's Volatility Scorecard (82/100) suggests a mild bullish skew in how MU has traded post-earnings historically, but that's a pattern, not a prediction.
+
+**COHR, RLAY, LMT, DVN:** no news dated today — same recurring limitation.
+
+**Today's (Dec 16) catalysts:** none confirmed in the three buckets.
+
+**No new candidates.**
+
+**For tomorrow's pre-market session:** MU's earnings reaction will be the first thing to check.
