@@ -370,3 +370,17 @@ User asked whether COHR/LMT's pullback off recent highs means they're "valued ah
 **COHR, DVN:** No news.
 
 **No new candidates.**
+
+## PAUSED — 2026-12-17, per explicit user instruction
+
+> "I'm going to pause all trading and just hold thru JAN. Lots of travel and other things. Please suspend activities. We will pick things back up and re-confirm processes and goals FEB-1"
+
+All three daily scheduled sessions (pre-market ~7:52am ET, noon ~11:47am ET, evening recap ~6:05pm ET) are **disabled** as of this entry — they will not fire again until manually re-enabled. A one-time reminder is scheduled for 2027-02-01 8:00am ET to prompt resuming and re-confirming the process/goals, as the user requested.
+
+**Snapshot of where things stood at pause:**
+- No positions held (COHR/MU/RLAY all closed out earlier in December with small gains).
+- Focus list: MU (semis, earnings reported 12/17, result not yet known as of this entry — check first on resume), COHR (optoelectronics, pulled back, likely tape-driven), RLAY (pharma, rallied hard on positive ASH data this week, now 10%+ above its stop-out level), LMT (defense, pulled back, may be lagging its growing contract backlog), DVN (energy, confirmed activist situation — Toms Capital/Kimmeridge pushing for a sale).
+- Market context: S&P 500 in a correction since Nov 20, down ~4.9% month-to-date as of mid-December — the worst December start since 2018.
+- Standing limitation noted throughout: web-search-only research has struggled to confirm same-day/this-week data reliably across virtually every session since the mode change (2026-12-10) — worth revisiting this when resuming, per the user's "re-confirm processes" framing.
+
+Nothing further will be logged here until the Feb 1 resumption.
