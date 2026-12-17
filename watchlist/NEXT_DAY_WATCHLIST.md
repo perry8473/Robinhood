@@ -344,3 +344,15 @@ User asked whether COHR/LMT's pullback off recent highs means they're "valued ah
 **No new candidates.**
 
 **For tomorrow's pre-market session: MU's earnings reaction is the clear priority.**
+
+## 2026-12-17 — Pre-market session
+
+**MU reports earnings TODAY after today's close** (correcting my own framing again — second time I've gotten this date wrong across sessions; no results exist yet, don't trust anything claiming otherwise until after today's close).
+
+**MU pre-earnings context:** rose ~4% yesterday (12/16) after Oracle's earnings beat revived the AI-chip trade ahead of MU's own report. The "+158% YTD into the report" figure is now reconfirmed by a second, explicitly-dated source — resolving the earlier conflict with a "+61.78%" figure; **158% YTD is the better-supported number.** Last quarter's reaction (Q4 FY26) was muted despite a beat — gross-margin outlook disappointed, called "priced in" — consistent with the inconsistent-reaction pattern already logged. No reliable signal either way for today's report.
+
+**COHR, RLAY, LMT, DVN:** no news today.
+
+**No new candidates.**
+
+**For today's noon/evening sessions: MU's actual results come after today's close, so tonight's evening recap is the first chance to have them — not this morning, and (lesson learned) not "last night" either.**
