@@ -356,3 +356,17 @@ User asked whether COHR/LMT's pullback off recent highs means they're "valued ah
 **No new candidates.**
 
 **For today's noon/evening sessions: MU's actual results come after today's close, so tonight's evening recap is the first chance to have them — not this morning, and (lesson learned) not "last night" either.**
+
+## 2026-12-17 — Noon check-in
+
+**Real market context found — this reframes the month:** S&P 500 closed Dec 15 at **6,893.46 (-1.3%)**, down **4.9% month-to-date** — the worst start to December since 2018, and the index has been in a correction since Nov 20. This is more severe than the "rough week" framing used in earlier sessions — it's a genuine multi-week correction, not a one-week wobble. This context matters for reading COHR/LMT's pullbacks (broad tape weakness, not necessarily company-specific) and for how notable RLAY's rally this week actually is (real strength against a falling market).
+
+**MU:** No pre-earnings news today; reports after tonight's close as already logged. For reference, its last actual report (Q3 FY26, June 24) beat big — $41.46B revenue vs $35.82B est., +14.6% after-hours.
+
+**RLAY:** Analyst sentiment reconfirmed strongly positive — 11 analysts in the past 3 months, all Strong Buy/Buy. One minor old item (CFO sold $350K in shares back in September) — not a fresh signal.
+
+**LMT:** No new news. Background found: a June contract reaction (+2.8%) and an August Saildrone/RIMPAC partnership where the stock fell 2.7% *despite* being positive news — another data point that LMT's price action has been decoupled from its own news flow lately, consistent with the "lagging its backlog" read.
+
+**COHR, DVN:** No news.
+
+**No new candidates.**
